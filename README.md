@@ -39,7 +39,7 @@ El enunciado fija el LTV de margen en **S/ 24** (S/ 12 al mes × 2 meses). Con u
 | Carpeta | Qué hay |
 |---|---|
 | [`03_entregable/`](03_entregable/) | **El entregable principal:** `Matriz_Experimentos_Reevalua_Victor_Morales.xlsx` — 9 pestañas, 369 fórmulas, cero errores, sin macros. |
-| [`04_expediente/`](04_expediente/) | **Expediente de proyecto en PDF** (29 páginas) bajo el marco del PMBOK 8: acta, planificación por dominios, bitácora de trabajo con IA, control de cambios, 27 decisiones con sus alternativas descartadas, 10 riesgos y trazabilidad. |
+| [`04_expediente/`](04_expediente/) | **Expediente de proyecto en PDF** (29 páginas) bajo el marco del PMBOK 8: acta, planificación por dominios, bitácora de trabajo con IA, control de cambios, 27 decisiones con sus alternativas descartadas, 10 riesgos y trazabilidad. Incluye además un documento de **fundamentos** (13 páginas) con la aritmética reproducible de cada cifra, el porqué de los siete canales descartados y las veintiuna preguntas difíciles con su respuesta. |
 | [`02_chats_ia/`](02_chats_ia/) | **Las tres conversaciones de simulación completas**, de principio a fin, con los cinco intentos descartados. También están pegadas íntegras dentro del Excel. |
 | [`01_investigacion/`](01_investigacion/) | Síntesis de las fuentes públicas: Reevalúa y los cinco referentes del enunciado. |
 | [`05_scripts/`](05_scripts/) | Los scripts de Python que **regeneran el libro de cálculo desde cero**. El modelo no es solo recalculable: es reproducible. |

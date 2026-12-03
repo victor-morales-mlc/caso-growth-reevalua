@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><title>Fundamentos para defender el caso — Reevalúa+</title>
+<style>
+@page { size: A4; margin: 16mm 14mm 15mm 14mm; }
+* { box-sizing: border-box; }
+body { font-family: Arial, Helvetica, sans-serif; font-size: 9.6pt; line-height: 1.5; color:#1a1a1a; margin:0; }
+h1 { font-size: 19pt; color:#1F3864; margin:0 0 2mm 0; line-height:1.2; }
+h2 { font-size: 13pt; color:#fff; background:#1F3864; padding:2.4mm 3mm; margin:8mm 0 4mm 0; page-break-after:avoid; }
+h3 { font-size: 10.8pt; color:#1F3864; margin:6mm 0 2mm 0; page-break-after:avoid; border-bottom:1.2pt solid #D9E2F3; padding-bottom:1mm; }
+h4 { font-size: 9.8pt; color:#1F3864; margin:4mm 0 1.5mm 0; page-break-after:avoid; }
+p { margin:0 0 2.6mm 0; text-align:justify; }
+ul,ol { margin:0 0 2.6mm 0; padding-left:5.5mm; } li { margin-bottom:1.3mm; text-align:justify; }
+table { width:100%; border-collapse:collapse; margin:0 0 4mm 0; font-size:8.3pt; }
+th { background:#D9E2F3; color:#1F3864; text-align:left; padding:1.6mm 2mm; border:0.5pt solid #9aa5b8; font-weight:bold; vertical-align:top; }
+td { padding:1.6mm 2mm; border:0.5pt solid #bfbfbf; vertical-align:top; }
+tr { page-break-inside:avoid; }
+.c{text-align:center}.r{text-align:right}
+.key{background:#FFF2CC}.tot{background:#E2EFDA}.alert{background:#FCE4D6}.grey{background:#F2F2F2}
+.cover { height:255mm; display:flex; flex-direction:column; justify-content:center; }
+.cover .rule { height:3pt; background:#1F3864; width:48mm; margin:0 0 7mm 0; }
+.cover .sub { font-size:12pt; color:#1F3864; margin:0 0 9mm 0; font-weight:bold; }
+.cover .meta { font-size:9.6pt; line-height:1.9; }
+.cover .box { border:0.9pt solid #1F3864; background:#F7F9FC; padding:5mm; margin-top:10mm; font-size:8.8pt; }
+.pb { page-break-before: always; }
+.lead { font-size:10.2pt; background:#F7F9FC; border-left:3pt solid #1F3864; padding:3.5mm 4mm; margin:0 0 4mm 0; }
+.q { border:0.6pt solid #c9d2e0; margin:0 0 3.5mm 0; page-break-inside:avoid; }
+.q .pq { background:#1F3864; color:#fff; padding:1.8mm 3mm; font-size:9.2pt; font-weight:bold; }
+.q .pa { padding:2.6mm 3mm; font-size:9.1pt; background:#fff; }
+.q .pn { padding:2mm 3mm; font-size:8.3pt; background:#FFF2CC; border-top:0.5pt solid #c9d2e0; }
+.q .pn b { color:#1F3864; }
+.calc { background:#F7F9FC; border:0.6pt solid #c9d2e0; padding:3mm 3.5mm; margin:0 0 3.5mm 0; font-size:9pt; page-break-inside:avoid; }
+.calc .t { font-weight:bold; color:#1F3864; display:block; margin-bottom:1.6mm; font-size:9.6pt; }
+.calc .f { font-family:"Courier New",monospace; font-size:8.4pt; line-height:1.45; background:#fff; border:0.5pt solid #d8dee8; padding:2.5mm 3mm; margin:1.5mm 0; display:block; white-space:pre-wrap; }
+.calc .w { font-size:8.3pt; color:#444; margin-top:1.6mm; }
+.big { font-size:11pt; font-weight:bold; color:#1F3864; }
+.foot { font-size:7.6pt; color:#666; border-top:0.5pt solid #ccc; padding-top:2mm; margin-top:6mm; }
+.say { background:#E2EFDA; border-left:3pt solid #4a7c3f; padding:2.6mm 3.5mm; margin:0 0 3mm 0; font-size:9.2pt; }
+.dont { background:#FCE4D6; border-left:3pt solid #C00000; padding:2.6mm 3.5mm; margin:0 0 3mm 0; font-size:9.2pt; }
+code { font-family:"Courier New",monospace; font-size:8.6pt; background:#f2f2f2; padding:0.3mm 1mm; }
+</style></head><body>
+
+<div class="cover">
+<div class="rule"></div>
+<h1>Fundamentos para explicar y defender el caso</h1>
+<div class="sub">Matriz de experimentos de growth — Reevalúa+ Perú</div>
+<div class="meta">
+<b>Víctor Waldir Morales Mallaupoma</b><br>
+victor.moramall@gmail.com · linkedin.com/in/victor-morales21<br>
+3 de diciembre de 2026
+</div>
+<div class="box">
+<b>Para qué sirve este documento.</b> El entregable es la hoja de cálculo; el expediente explica cómo se construyó.
+Esto es lo tercero: <b>el material para sostener el caso en una conversación</b>, cuando alguien al frente pregunta de
+dónde sale un número, por qué descartaste un canal obvio o qué harías si tu supuesto principal falla.
+<br><br>
+Está ordenado para usarse en ese orden: primero el guion de apertura y los números que conviene tener de memoria;
+después la aritmética que hay que poder reproducir en una pizarra; luego el fundamento de cada decisión; y al final
+las veintiún preguntas difíciles con su respuesta, las tres debilidades reales del caso y lo que conviene no decir.
+<br><br>
+<b>Todas las cifras de este documento salen del libro de cálculo entregado</b>, escenario base, y están verificadas contra él.
+Si alguna no cuadra, manda el libro: ahí está la fórmula.
+</div>
+</div>
+
+<div class="pb"></div>
+<h2>1. El guion de apertura</h2>
+
+<h3>1.1 Si te dicen «cuéntanos tu caso» — 90 segundos</h3>
+<div class="say">
+«El enunciado me dio el LTV: S/ 12 de margen al mes por dos meses, S/ 24. Lo primero que hice fue preguntarme cuánto puedo
+pagar por un cliente con eso. Si quiero un LTV sobre CAC de 1,5 veces, el techo de CAC es S/ 16.
+<br><br>
+Con S/ 16 de techo, la adquisición pagada en frío queda descartada: en Perú un lead cuesta entre S/ 3 y S/ 8 y convierte a
+primer pago entre 1% y 3%, lo que deja el CAC entre S/ 100 y S/ 800. Entre seis y cincuenta veces por encima.
+<br><br>
+Entonces los tres experimentos no los elegí por creatividad, los elegí por restricción: base propia, donde el costo marginal
+es casi cero; alianza con empleadores, donde el costo fijo se reparte entre muchos; y pago por resultado, donde el CAC queda
+fijado por contrato. El medio pagado entra una sola vez, con S/ 283, y no para adquirir sino para medir cuánto cuesta de
+verdad un lead de Reevalúa, que hoy es un número que nadie tiene.
+<br><br>
+Después simulé los mensajes con perfiles ficticios y ahí salieron dos cosas que cambiaron el diseño, no el copy. Y al construir
+el modelo encontré un error en mi propio razonamiento sobre los referidos, que corregí y dejé documentado — y la versión
+corregida resultó ser la conclusión más importante del caso: el canal de referidos de Reevalúa+ no es un problema de
+adquisición, es un problema de retención.»
+</div>
+<p class="small"><b>Por qué funciona este guion:</b> abre con aritmética y no con una idea. Lo primero que escuchan es que
+leíste la restricción económica, que es exactamente lo que un caso con el LTV dado de antemano está probando. Y cierra
+ofreciendo el error propio, que es lo que te diferencia de un candidato que presenta un plan sin fisuras.</p>
+
+<h3>1.2 Si te dan 10 minutos para presentar</h3>
+<table>
+<tr><th style="width:12%">Minuto</th><th style="width:30%">Qué cubres</th><th style="width:58%">Qué muestras en pantalla</th></tr>
+<tr><td class="c">0 – 1,5</td><td>La restricción económica</td><td>Pestaña <b>Supuestos</b>, sección 2: la celda «CAC techo para poder ESCALAR» calculándose sola a partir del LTV.</td></tr>
+<tr><td class="c">1,5 – 4</td><td>Los tres experimentos y por qué esos</td><td>Pestaña <b>Matriz</b>, columnas C a H. Una frase por fila: a quién le pasa qué y cuál es la hipótesis.</td></tr>
+<tr><td class="c">4 – 6</td><td>Cómo mido de verdad</td><td>Pestaña <b>Matriz</b>, columnas U y V: atribución y descuento de incrementalidad. Enfatiza el holdout.</td></tr>
+<tr><td class="c">6 – 7,5</td><td>Los dos hallazgos de las simulaciones</td><td>Pestaña <b>Chats de IA</b>: muestra <i>un</i> intento descartado, no la conversación entera. El V2 de la fila 2 es el más contundente.</td></tr>
+<tr><td class="c">7,5 – 9</td><td>La decisión y el hallazgo de retención</td><td>Pestaña <b>Decisión</b>, sección 4: las tres decisiones del día 30 y la celda de comisión máxima admisible.</td></tr>
+<tr><td class="c">9 – 10</td><td>Qué harías el día 31</td><td>Nada en pantalla. Mirarlos y responder.</td></tr>
+</table>
+<p class="small"><b>Regla:</b> no recorras las nueve pestañas. Un recorrido completo del archivo gasta los diez minutos y no
+demuestra criterio, solo trabajo. Muestra cuatro pestañas y deja que te pregunten por las otras.</p>
+
+<h3>1.3 Los números que conviene tener de memoria</h3>
+<table>
+<tr><th style="width:52%">Dato</th><th class="c" style="width:16%">Valor</th><th style="width:32%">Para qué lo vas a necesitar</th></tr>
+<tr class="key"><td><b>LTV de margen</b></td><td class="c"><b>S/ 24</b></td><td>Es el punto de partida de todo. S/ 12 × 2 meses.</td></tr>
+<tr class="key"><td><b>Techo de CAC para escalar (umbral 1,5x)</b></td><td class="c"><b>S/ 16</b></td><td>La cifra que ordena el caso entero.</td></tr>
+<tr><td>CAC máximo para no destruir margen (1,0x)</td><td class="c">S/ 24</td><td>El piso absoluto.</td></tr>
+<tr><td>CAC en frío estimado en Perú</td><td class="c">S/ 100 – 800</td><td>El contraste que justifica descartar medios pagados.</td></tr>
+<tr class="tot"><td><b>Experimento 1 — LTV/CAC y CAC</b></td><td class="c"><b>1,86x · S/ 12,92</b></td><td>El único que pasa el umbral con holgura.</td></tr>
+<tr><td>Experimento 2 — LTV/CAC amortizado y a 30 días</td><td class="c">1,30x · 0,52x</td><td>Vas a tener que explicar la diferencia entre los dos.</td></tr>
+<tr><td>Experimento 3 — LTV/CAC variable</td><td class="c">1,40x</td><td>Y su CAC está fijado por contrato en S/ 17.</td></tr>
+<tr class="tot"><td><b>Programa en régimen — LTV/CAC y CAC</b></td><td class="c"><b>1,55x · S/ 15,44</b></td><td>La lectura con la que pides el siguiente tramo.</td></tr>
+<tr><td>Programa a 30 días</td><td class="c">0,96x</td><td>La lectura dura. Dila tú antes de que la digan ellos.</td></tr>
+<tr><td>Primeros pagos incrementales en 30 días</td><td class="c">116</td><td>El resultado del programa completo, escenario base.</td></tr>
+<tr class="key"><td><b>Comisión máxima admisible por referido</b></td><td class="c"><b>S/ 14</b></td><td>El hallazgo. Contra los S/ 25–30 que pidió el referidor simulado.</td></tr>
+<tr><td>Factor k y multiplicador del árbol</td><td class="c">0,29 · 1,41x</td><td>Cada comprador de origen trae 0,41 compradores más.</td></tr>
+<tr><td>Meses de retención necesarios (en régimen)</td><td class="c">1,93</td><td>Cabe dentro de los 2 que da el enunciado, sin holgura.</td></tr>
+<tr><td>Reparto: EXP-1 / EXP-2 / EXP-3 / medición / reserva</td><td class="c">735 / 1.453 / 729 / 283 / 800</td><td>Suma exacta S/ 4.000.</td></tr>
+</table>
+
+<div class="pb"></div>
+<h2>2. La aritmética que tienes que poder hacer en una pizarra</h2>
+<p>Si alguien te pregunta de dónde sale un número y tienes que abrir el archivo para responder, el número no es tuyo. Estos
+seis cálculos son los que conviene poder reproducir a mano.</p>
+
+<div class="calc"><span class="t">1 · El techo de CAC — es el cálculo del que cuelga todo el caso</span>
+<span class="f">LTV de margen       = S/ 12 al mes × 2 meses pagados = S/ 24
+Techo de CAC        = LTV ÷ umbral LTV/CAC = 24 ÷ 1,5 = <b>S/ 16</b></span>
+<div class="w"><b>Si te preguntan por el umbral de 1,5x:</b> es decisión propia y está en una celda editable. Lo elegí porque un piloto
+de 30 días con 57 pagos incrementales tiene error de medición grande; con 3x descartaría canales que sí sirven, y con 1,0x
+escalaría cosas que no dejan utilidad. Si la empresa tiene otra política, se cambia la celda y los veredictos se recalculan solos.</div></div>
+
+<div class="calc"><span class="t">2 · Por qué el medio pagado no cabe</span>
+<span class="f">CAC en frío = CPL ÷ conversión de lead a primer pago
+Optimista:  S/ 3 ÷ 3%  = S/ 100      Pesimista: S/ 8 ÷ 1% = S/ 800
+Para que cupiera en S/ 16 al 3%:  CPL máximo = 16 × 0,03 = <b>S/ 0,48</b></span>
+<div class="w">El argumento no es que el rango sea exacto: es que <b>incluso el extremo optimista está 6 veces por encima del techo</b>, y que
+haría falta un CPL de cincuenta céntimos para que funcionara. Por eso los S/ 283 de la sonda: si el CPL real de Reevalúa
+resulta mucho menor de lo que supongo, mi conclusión cambia y quiero enterarme.</div></div>
+
+<div class="calc"><span class="t">3 · El experimento 1, de punta a punta</span>
+<span class="f">Base contactable 4.500  →  tratamiento 3.600 (80%)  ·  holdout 900 (20%)
+
+Respuestas al CTA    = 3.600 × 11%            =   396
+Pagos brutos         =   396 × 18%            = 71,28
+Pagos sin campaña    = 3.600 × 0,4%           = 14,40   ← tasa medida en el holdout
+Pagos INCREMENTALES  = 71,28 − 14,40          = <b>56,88</b>
+
+Costo = (3.600 × 1,4 mensajes × S/ 0,12) + S/ 130 fijo = 604,80 + 130 = S/ 734,80
+CAC   = 734,80 ÷ 56,88 = <b>S/ 12,92</b>        LTV/CAC = 24 ÷ 12,92 = <b>1,86x</b>
+Margen después de adquisición = (56,88 × 24) − 734,80 = <b>S/ 630,32</b></span>
+<div class="w"><b>La línea que tienes que subrayar al explicarlo:</b> el CAC se divide entre los pagos <i>incrementales</i>, no entre los brutos.
+Dividir entre 71,28 daría S/ 10,31 y un ratio de 2,33x — se vería mejor y sería falso, porque 14 de esos pagos habrían
+ocurrido igual sin campaña.</div></div>
+
+<div class="calc"><span class="t">4 · El experimento 2 y la amortización del convenio</span>
+<span class="f">Alcance = 3 empresas × 400 colaboradores = 1.200
+Activaciones = 1.200 × 7% = 84    Pagos brutos = 84 × 40% = 33,6
+Pagos sin campaña = 1.200 × 0,2% = 2,4   →  INCREMENTALES = <b>31,2</b>
+
+Costo a 30 días = (3 × S/ 350 de firma) + (33,6 × S/ 12 del mes sin costo) = 1.050 + 403 = S/ 1.453
+  CAC a 30 días      = 1.453 ÷ 31,2 = S/ 46,58   →  0,52x   ✗
+Costo amortizado = (1.050 ÷ 6 meses) + 403 = 175 + 403 = S/ 578
+  CAC amortizado     =   578 ÷ 31,2 = <b>S/ 18,53</b>   →  <b>1,30x</b></span>
+<div class="w"><b>El argumento:</b> los S/ 1.050 son la firma de un contrato que dura meses, no el costo de una campaña. Cargarlo entero al
+primer mes mata un activo reutilizable. Por eso la métrica de decisión del experimento 2 a los 30 días <b>no es el CAC sino la
+tasa de activación</b>: si activa 7%, el convenio sirve y el CAC se arregla con el tiempo; si activa menos de 2%, lo mato.</div></div>
+
+<div class="calc"><span class="t">5 · El factor k y el multiplicador del árbol</span>
+<span class="f">Compradores de origen (G0) = 56,88 del EXP-1 + 31,2 del EXP-2 = 88,08
+Referidores activos  = 88,08 × 35%  = 30,83
+Invitaciones         = 30,83 × 6    = 184,97
+Pagos generación 1   = 184,97 × 14% = 25,90
+
+k = pagos G1 ÷ compradores G0 = 25,90 ÷ 88,08 = <b>0,29</b>
+Multiplicador total = 1 ÷ (1 − k) = 1 ÷ 0,71 = <b>1,41x</b></span>
+<div class="w"><b>Qué significa:</b> k menor que 1 quiere decir que el bucle decae y necesita alimentación constante de los otros dos
+experimentos. Cada comprador de origen termina trayendo 0,41 compradores más sumando todas las generaciones.
+<b>Nunca lo llames viral.</b> Con k = 0,29 no lo es, y decirlo te deja mal parado ante cualquiera que sepa el término.</div></div>
+
+<div class="calc"><span class="t">6 · La comisión máxima admisible — el hallazgo del caso</span>
+<span class="f">Comisión máxima = (LTV ÷ umbral) − costo de operación por pago
+                = (24 ÷ 1,5) − 2 = 16 − 2 = <b>S/ 14</b>
+
+El referidor simulado pidió S/ 25 a S/ 30. La brecha no se cierra con copy.
+Se cierra con retención:
+  3 meses → LTV 36 → techo = (36 ÷ 1,5) − 2 = <b>S/ 22</b>
+  4 meses → LTV 48 → techo = (48 ÷ 1,5) − 2 = <b>S/ 30</b>  ← justo lo que pidió</span>
+<div class="w"><b>Cómo rematarlo:</b> «con cuatro meses de vida del cliente, la comisión que el referidor considera digna se vuelve exactamente
+pagable. Por eso el umbral de escalamiento del experimento 3 está amarrado a la retención del mes 3 y no al CAC de los 30 días:
+el CAC ya lo sé, lo fijo yo por contrato. Lo que no sé es si el producto retiene.»</div></div>
+
+<div class="pb"></div>
+<h2>3. Por qué estos tres canales y no los obvios</h2>
+<p>Esta es la pregunta que más probablemente te van a hacer, porque los canales que descartaste son los que todo el mundo
+usa. Conviene tener la respuesta por canal y no en general.</p>
+<table>
+<tr><th style="width:20%">Canal descartado</th><th style="width:44%">Por qué se descartó</th><th style="width:36%">La frase corta para responder</th></tr>
+<tr class="alert"><td><b>Meta y Google Ads</b></td><td>El CAC en frío queda entre S/ 100 y S/ 800 contra un techo de S/ 16. No es un problema de optimización de campaña: es un problema de orden de magnitud.</td><td>«Las fintech peruanas pagan medios porque su LTV lo aguanta. Un préstamo deja cientos de soles de margen en la primera operación; esta suscripción deja S/ 24 en dos meses. Son dos negocios distintos aunque sea la misma empresa.»</td></tr>
+<tr><td><b>SEO y contenido</b></td><td>No produce suscripciones dentro de una ventana de 30 días. Es buena inversión y no es un experimento.</td><td>«Lo haría, pero no con este presupuesto ni con este horizonte. Medirlo en 30 días sería medir ruido.»</td></tr>
+<tr><td><b>Creadores de finanzas personales</b></td><td>Costo fijo alto contra un presupuesto de S/ 4.000, atribución débil, y riesgo reputacional alto en una categoría donde abundan los promotores de «arreglo tu Infocorp».</td><td>«Con S/ 4.000 pagaría un creador y me quedaría sin experimento. Y en esta categoría la marca que te asocias importa más que el alcance.»</td></tr>
+<tr><td><b>Comparadores y afiliados financieros</b></td><td>Pagan por lead de crédito, no por suscripción de asesoría. El incentivo del afiliado empuja al usuario al préstamo, que es exactamente lo contrario de lo que Reevalúa+ vende.</td><td>«El afiliado cobra por originar crédito. Me traería al usuario equivocado y encima desalineado con el producto.»</td></tr>
+<tr><td><b>Telemarketing saliente</b></td><td>El costo por hora dispara el CAC muy por encima del techo, y el producto ya tiene un canal donde el usuario está.</td><td>«El mismo mensaje por WhatsApp cuesta S/ 0,12 y lo lee cuando quiere. La llamada cuesta órdenes de magnitud más y molesta.»</td></tr>
+<tr><td><b>Descuento de precio general</b><br>(50% el primer mes a todos)</td><td>Regala margen justo donde el margen es la restricción. Bajar el precio a S/ 10 reduce el LTV a S/ 12 y el techo de CAC a S/ 8: empeora el problema que se intenta resolver.</td><td>«Bajar el precio me baja el techo de CAC a la mitad. Estaría resolviendo conversión rompiendo la economía.»</td></tr>
+<tr><td><b>Correo electrónico a la base</b></td><td>El producto <i>es</i> WhatsApp: Reevalúa+ se entrega como seguimiento por WhatsApp. Usar correo sería mandar al usuario a un canal donde el servicio no vive.</td><td>«No es una elección de medio. El canal es el producto.»</td></tr>
+</table>
+
+<h3>3.1 Y por qué sí los tres que elegí</h3>
+<table>
+<tr><th style="width:22%">Experimento</th><th style="width:78%">El fundamento en una frase defendible</th></tr>
+<tr class="key"><td><b>1 · Base libre</b></td><td>Es el único activo de adquisición que la empresa <b>ya tiene y no está cobrando</b>: gente que entregó su dato voluntariamente, vio su score y se fue. El costo marginal de hablarle es de céntimos y el dato ya está consentido. Si hay un canal que respeta un techo de S/ 16, es este.</td></tr>
+<tr class="key"><td><b>2 · Empleadores</b></td><td>Es el único que construye un <b>activo que sobrevive a la campaña</b>. Un convenio firmado sigue produciendo altas el mes 2, el 3 y el 6 sin volver a pagar el costo de firma. Además «Reevalúa para empresas» ya existe en la web: no estoy inventando un canal, estoy rediseñando su mecánica de activación.</td></tr>
+<tr class="key"><td><b>3 · Referidos</b></td><td>Es el único donde el <b>CAC queda fijado por contrato y no por pronóstico</b>. Pago S/ 15 contra primer pago efectivo: el CAC variable es S/ 17 y lo sé antes de empezar. Con un presupuesto chico y sin histórico propio, un canal cuyo costo no puede sorprenderte vale más que uno con mejor promesa.</td></tr>
+</table>
+
+<div class="pb"></div>
+<h2>4. Las veintiún preguntas difíciles</h2>
+
+<div class="q"><div class="pq">1. Tus tasas de conversión son inventadas. ¿Por qué debería creerte?</div>
+<div class="pa">No deberías, y por eso no te pido que las creas. Están declaradas como supuestos míos en la hoja Supuestos, cada una con su rango y su razón. El diseño no depende de que yo acierte: el holdout del 20% mide la tasa espontánea real y la comparación del día 30 es contra ese número medido, no contra mi pronóstico. Lo que sí defiendo es la estructura. El techo de CAC de S/ 16 no es un supuesto: es aritmética sobre los datos que da el enunciado.</div>
+<div class="pn"><b>Clave:</b> separa supuestos de aritmética. Nunca defiendas una tasa como si fuera un dato.</div></div>
+
+<div class="q"><div class="pq">2. ¿De dónde sacas que el CAC en frío es S/ 100 a 800?</div>
+<div class="pa">Es un rango construido, no un dato: CPL de S/ 3 a 8 dividido por una conversión de lead frío a primer pago de 1% a 3%. El punto no es la precisión sino el orden de magnitud: incluso el extremo más favorable, S/ 3 sobre 3%, da S/ 100 y está seis veces por encima del techo. Para que cupiera haría falta un CPL de S/ 0,48. Por eso destiné S/ 283 a medirlo de verdad: si el CPL real de Reevalúa resulta mucho menor, mi conclusión cambia y prefiero enterarme con S/ 283 que con S/ 2.000.</div></div>
+
+<div class="q"><div class="pq">3. El experimento 2 da 0,52x a 30 días. En mi empresa eso se mata.</div>
+<div class="pa">Si fuera una campaña yo también lo mataría. No lo es: es la firma de un contrato que dura meses. Los S/ 1.050 de firma se pagan una vez; repartidos en seis meses son S/ 175 al mes, y con eso el CAC baja de S/ 46,58 a S/ 18,53 y el ratio sube a 1,30x. Por eso la métrica de decisión del experimento 2 a los 30 días no es el CAC sino la tasa de activación. Si activa 7%, el convenio sirve. Si activa menos de 2%, no hay demanda y lo mato.</div>
+<div class="pn"><b>No digas</b> que el experimento 2 es rentable a 30 días. No lo es, y afirmarlo te deja sin el argumento de la amortización.</div></div>
+
+<div class="q"><div class="pq">4. ¿Por qué no Meta Ads? Todas las fintech peruanas lo hacen.</div>
+<div class="pa">Lo hacen porque su LTV lo aguanta. Un préstamo personal deja cientos de soles de margen en la primera operación; Reevalúa+ deja S/ 24 en dos meses. Son dos negocios distintos aunque sea la misma empresa: Reevalúa probablemente sí debería pagar medios para originar crédito. Lo que no se paga con medios pagados es una suscripción de S/ 20 al mes.</div></div>
+
+<div class="q"><div class="pq">5. ¿Y si la base libre que supones no existe o es mucho menor?</div>
+<div class="pa">Cambio una celda y el modelo recalcula entero. Lo corrí: con 2.000 usuarios en lugar de 4.500, el experimento 1 queda en 1,52x y el programa completo baja de 116 a 74 primeros pagos. Sigue pasando el umbral, con menos holgura. Está documentado en la pestaña Automatización como prueba 2. Y el día 1 del piloto ese número deja de ser supuesto, porque la audiencia se construye con una consulta.</div></div>
+
+<div class="q"><div class="pq">6. El holdout del 20% te quita alcance. ¿No es un lujo con S/ 4.000?</div>
+<div class="pa">Cuesta 900 usuarios y compra la única cosa que este piloto tiene que producir. Sin holdout, el día 30 tengo 71 pagos y no sé si la campaña causó 71, 14 o ninguno. Escalar sobre eso es el error más caro de todos, porque multiplicas presupuesto sobre un efecto que quizá no existe. Y los 900 usuarios no se pierden: quedan para el tramo siguiente, cuando ya sé si el mensaje funciona.</div></div>
+
+<div class="q"><div class="pq">7. ¿Cómo sabes que tus mensajes funcionan si solo los probaste con IA?</div>
+<div class="pa">No lo sé, y está escrito así en la hoja. La simulación sirve para una cosa concreta: encontrar objeciones y descartar versiones a costo cero. Descartó cinco mensajes y, más importante, cambió el diseño de dos experimentos — no el copy, el diseño. El experimento 2 pasó de «RRHH inscribe» a «la empresa avala y no inscribe» por lo que dijo un perfil simulado. Para lo que no sirve es para estimar tasas de compra, y por eso ninguna tasa del modelo sale de ahí.</div></div>
+
+<div class="q"><div class="pq">8. ¿Por qué pagas S/ 15 si el referidor te pidió S/ 30?</div>
+<div class="pa">Porque S/ 14 es el techo que admite un LTV de S/ 24 con umbral de 1,5x: veinticuatro dividido entre uno coma cinco son dieciséis, menos dos de operación. Pagar S/ 30 sería comprar crecimiento con margen que no existe. Y ahí está el hallazgo del caso: la brecha entre lo que puedo pagar y lo que él quiere es el síntoma, no el problema. El problema es que el cliente vive dos meses. Con tres el techo sube a S/ 22; con cuatro llega exactamente a los S/ 30 que pidió.</div></div>
+
+<div class="q"><div class="pq">9. Tu programa completo da 0,96x a 30 días. ¿Me propones perder plata?</div>
+<div class="pa">A 30 días sí: S/ 131 negativos. Y es la lectura correcta para el mes uno, porque carga entera la firma de los convenios y la construcción del programa de referidos. En régimen, sin esos costos de arranque, el programa da 1,55x con un CAC de S/ 15,44, por debajo del techo. Por eso mi recomendación no es escalar los tres: es escalar el 1, ajustar el 2 y usar el 3 para medir retención.</div>
+<div class="pn"><b>Táctica:</b> di tú el 0,96x antes de que lo encuentren ellos. Presentarlo tú convierte una objeción en una demostración de rigor.</div></div>
+
+<div class="q"><div class="pq">10. Si dices que k no cambia el CAC, ¿para qué sirve seguir dos generaciones?</div>
+<div class="pa">Sirve para el volumen y porque el enunciado lo pide. Con k de 0,29 el multiplicador es 1,41: cada comprador de origen trae 0,41 compradores más sumando todas las generaciones, y eso reparte los costos fijos de los experimentos 1 y 2 entre más compradores, lo que baja el CAC mezclado del programa. Lo que corregí fue la afirmación de que la segunda generación arregla la economía unitaria del canal. No la arregla, y creer que sí te lleva a subir la comisión en lugar de mirar la retención.</div></div>
+
+<div class="q"><div class="pq">11. ¿Qué número miras el día 6 y qué haces con él?</div>
+<div class="pa">La tasa de respuesta al CTA, abierta por variante. Por debajo de 4% el mensaje no funciona y reescribo antes de quemar presupuesto. Entre 4% y 8% ajusto el primer renglón y el horario de envío, que no cuestan nada. Por encima de 8% dejo correr hasta el día 30. En paralelo miro los reportes de spam: más de tres por cada mil envíos y paro, porque el número de WhatsApp de Reevalúa vale más que el resultado de este experimento.</div></div>
+
+<div class="q"><div class="pq">12. ¿Cuál es el mayor riesgo de tu plan?</div>
+<div class="pa">Que la plantilla de WhatsApp se clasifique como <i>marketing</i> y no como <i>utilidad</i>. Pasa el costo por mensaje de S/ 0,12 a S/ 0,25, y con eso el experimento 1 cae de 1,86x a 0,98x: deja de pagarse. Es el riesgo R-01 y es lo primero que confirmo el día 1, probando una sola plantilla antes de presupuestar el envío completo. Lo corrí como prueba de sensibilidad y está en la pestaña Automatización.</div></div>
+
+<div class="q"><div class="pq">13. Si te doy S/ 40.000 en lugar de S/ 4.000, ¿qué cambia?</div>
+<div class="pa">No haría lo mismo diez veces. La base libre es finita: con 4.500 usuarios el experimento 1 topa y no escala con dinero, escala con tamaño de base. Pondría el grueso en convenios con empresas grandes, que es donde el modelo dice que está la palanca — pasar de 400 a 500 colaboradores por convenio sube el ratio amortizado de 1,30x a cerca de 1,48x, mientras que sumar empresas de 400 lo deja igual. Y abriría el frente de retención, que es lo que levanta el techo de CAC para todo lo demás. Recién con el techo más alto probaría medios pagados en serio.</div></div>
+
+<div class="q"><div class="pq">14. Tu recomendación de retención, ¿no es salirte de lo que te pedí?</div>
+<div class="pa">Sí, y por eso la marco como recomendación y no como experimento, explícitamente fuera del alcance declarado. La incluyo porque los tres experimentos comparten la restricción de LTV y ninguno la puede resolver desde adentro. Si me contratan para subir suscripciones y no digo que el techo está en la vida del cliente, estaría optimizando dentro de una caja sin avisar que la caja es el problema.</div></div>
+
+<div class="q"><div class="pq">15. ¿Por qué WhatsApp y no correo o SMS?</div>
+<div class="pa">Porque el producto ya vive ahí: Reevalúa+ se entrega como seguimiento por WhatsApp, según la propia web. El canal no es una elección de medio, es el producto. Y el usuario de la base ya tuvo conversación previa con ese número, que es lo que hace que el mensaje no llegue en frío.</div></div>
+
+<div class="q"><div class="pq">16. Ofrecer esto a trabajadores endeudados a través de su empleador, ¿no es predatorio?</div>
+<div class="pa">Puede serlo, y es exactamente por eso que el diseño prohíbe dos cosas: el descuento por planilla y que la empresa reciba datos individuales. Sin esas dos prohibiciones el producto se puede convertir en un mecanismo de presión laboral. La simulación lo mostró con claridad: el perfil de menor ingreso temía que su jefe la asociara a endeudamiento teniendo ella responsabilidad sobre caja. Y en el experimento 3 el umbral de parar incluye cualquier señal de que los referidores fuercen altas para cobrar: en ese caso paro el programa, no recorto la comisión.</div></div>
+
+<div class="q"><div class="pq">17. ¿Y si una empresa te exige el descuento por planilla para firmar?</div>
+<div class="pa">No firmo. Está en el registro de riesgos como R-04 con respuesta «rechazar». Es el único punto donde prefiero perder el convenio, porque el descuento por planilla es justamente lo que expone al colaborador y lo que hizo que la jefa de RRHH simulada se negara a trabajar con un proveedor anterior.</div></div>
+
+<div class="q"><div class="pq">18. ¿Por qué 1,5x de umbral y no 3x?</div>
+<div class="pa">Porque es un piloto de 30 días con muestras chicas: 57 pagos incrementales tienen un error de medición considerable. Con 3x descartaría canales que sí sirven solo porque el piloto fue pequeño; con 1,0x escalaría cosas que recuperan el margen pero no dejan utilidad. 1,5x es la holgura mínima para absorber el error sin autoengañarme. Y es una celda editable: si la empresa tiene otra política de retorno, se cambia el número y los tres veredictos se recalculan.</div></div>
+
+<div class="q"><div class="pq">19. ¿Cómo atribuyes si el usuario paga por otro camino?</div>
+<div class="pa">El enlace de pago lleva un parámetro único por usuario con su identificador, la variante y la campaña, y la ventana de atribución es de 14 días desde el envío. Si paga por otra vía, se reconcilia por número de celular contra la lista de tratamiento. Y la regla importante: un usuario que estaba en el holdout y paga se cuenta siempre como conversión espontánea, nunca como atribuida, aunque haya pagado el mismo día.</div></div>
+
+<div class="q"><div class="pq">20. Si tuvieras que quedarte con un solo experimento, ¿cuál?</div>
+<div class="pa">El 1. Es el único donde la disposición a pagar se mide limpia: sin mes gratis, sin aval de un tercero y sin comisión que distorsione. Y es el único con holdout aleatorio puro. Si la gente paga ahí, paga de verdad. Los otros dos son valiosos, pero ambos tienen algo que empuja la conversión por fuera del producto.</div></div>
+
+<div class="q"><div class="pq">21. ¿Qué harías el día 31?</div>
+<div class="pa">Tres cosas concretas. Ampliar el experimento 1 a la base restante con la reserva, bajando el holdout del 20% al 10% ahora que la tasa espontánea ya está medida. Reenfocar el experimento 2 hacia empresas de 500 o más colaboradores en lugar de sumar más empresas chicas. Y no tocar el experimento 3 hasta tener la cohorte del mes 3, porque su decisión depende de la retención y no del CAC. En paralelo, presentar el caso de la retención con el número de la celda de comisión máxima admisible, que es el argumento más sólido que tengo para pedir trabajo de producto.</div></div>
+
+<div class="pb"></div>
+<h2>5. Las tres debilidades reales del caso</h2>
+<p>Conviene conocerlas antes de que te las señalen. En las tres, la respuesta correcta empieza reconociéndolas.</p>
+
+<table>
+<tr><th style="width:26%">Debilidad</th><th style="width:36%">Por qué es real</th><th style="width:38%">Cómo responder</th></tr>
+<tr class="alert"><td><b>El tamaño de muestra de 30 días no da significancia estadística</b></td><td>57 pagos incrementales contra 14 espontáneos es una señal de dirección, no un resultado con intervalo de confianza estrecho. Con cifras así, una diferencia moderada puede ser ruido.</td><td>«Tienes razón: a 30 días esto da señal de dirección, no significancia. Por eso el umbral de escalar es 1,5x y no 1,1x — la holgura está puesta justamente para absorber ese error. Y la decisión del día 30 no es escalar en grande: es autorizar un segundo tramo con más volumen, que es el que da significancia.»</td></tr>
+<tr class="alert"><td><b>El experimento 3 depende por completo de los otros dos</b></td><td>No tiene audiencia propia: su generación 0 son los compradores del 1 y del 2. En el escenario bajo produce 0,89 pagos, es decir, prácticamente nada.</td><td>«Es una dependencia de diseño, no un defecto: un programa de referidos sin compradores no tiene de dónde salir. Lo que sí hice fue no gastarle presupuesto por adelantado: su costo es casi todo variable y solo se paga si hay referidos que pagan. En el escenario bajo cuesta S/ 265, no S/ 729.»</td></tr>
+<tr class="alert"><td><b>Todo está construido sin acceso a datos de la empresa</b></td><td>La base libre, la tasa espontánea y la retención real son supuestos. Tres de los parámetros más sensibles del modelo son cifras que Reevalúa tiene y yo no.</td><td>«Es la limitación principal y por eso el modelo está armado como está: cada uno de esos tres números vive en una celda, declarado como supuesto, con su sensibilidad escrita. En la primera semana con acceso a datos, los tres dejan de ser supuestos y el modelo entrega otra cosa. Lo que no cambia con acceso a datos es la restricción de LTV, que es de donde sale el diseño.»</td></tr>
+</table>
+
+<h3>5.1 Lo que conviene no decir</h3>
+<div class="dont">
+<b>«Esto va a funcionar.»</b> → Di: «esto es lo que el piloto mide, y este es el número con el que decido».<br>
+<b>«Es un programa de referidos viral.»</b> → Con k de 0,29 no lo es. Di «decae, con multiplicador de 1,41».<br>
+<b>«El experimento 2 es rentable.»</b> → A 30 días no lo es. Di «es rentable amortizado, y a 30 días su métrica no es el CAC».<br>
+<b>Defender una tasa inventada como si fuera un dato.</b> → En cuanto dudes de un número, di que es supuesto y señala la celda.<br>
+<b>Improvisar un número que no recuerdas.</b> → «No lo tengo de memoria, está en la pestaña Simulación; lo que sí te puedo decir es de dónde sale».<br>
+<b>Pedir disculpas por el 0,96x del programa a 30 días.</b> → No es un error del plan: es el costo de arranque bien contabilizado. Preséntalo como decisión, no como problema.
+</div>
+
+<h3>5.2 Si te preguntan algo que no sabes</h3>
+<div class="say">
+«No lo tengo. Lo buscaría en [fuente concreta] y lo pondría en la celda de supuestos con su rango, para que se vea cuánto mueve
+el resultado.» — Es una mejor respuesta que una estimación improvisada, y además es coherente con cómo está construido todo el
+trabajo. La única respuesta que te resta es inventar un número y que te pidan de dónde salió.
+</div>
+
+<div class="pb"></div>
+<h2>6. Fundamento de cada decisión de diseño</h2>
+<p>Por si te preguntan por una en particular. Cada una con su alternativa descartada, que es lo que demuestra que fue una decisión y no una ocurrencia.</p>
+<table>
+<tr><th style="width:26%">Decisión</th><th style="width:26%">Alternativa descartada</th><th style="width:48%">Fundamento</th></tr>
+<tr><td>Entregar el diagnóstico gratis antes de nombrar el precio</td><td>Anunciar el diagnóstico y cobrar por verlo</td><td>El perfil rechazó la segunda versión con más molestia que la primera: «me abriste la curiosidad y me cerraste la puerta». Retener el diagnóstico genera rechazo, no deseo.</td></tr>
+<tr class="key"><td>Convertir «no borramos registros, no garantizamos rebajas» en titular</td><td>Dejarlo como letra chica al final</td><td>En una categoría contaminada por el fraude de «limpieza de Infocorp», la renuncia explícita es el activo diferencial más defendible que tiene la marca. El perfil lo dijo textual: «el que me promete menos me da más confianza».</td></tr>
+<tr><td>Vender el aviso de vencimiento, no el reporte de deudas</td><td>Vender «reporte, metas y seguimiento»</td><td>El usuario calcula solo que evitar una mora al mes paga los S/ 20. El beneficio abstracto no se calcula, y lo que no se calcula no se compra.</td></tr>
+<tr><td>Dos variantes de mensaje por motivación, no por demografía</td><td>Un mensaje único para toda la base</td><td>El perfil sin mora se sintió agraviado: «me estás metiendo en un grupo al que no pertenezco». La variante B no existía en el diseño: la obligó la prueba de resistencia.</td></tr>
+<tr class="key"><td>El empleador avala pero no inscribe</td><td>Inscripción por RRHH con cláusula de confidencialidad</td><td>El acto observable de pedir el beneficio ya expone al colaborador, por muy confidencial que sea el dato después. «Es como decir que tu voto es secreto, pero para votar tienes que pedirle la cédula al jefe.»</td></tr>
+<tr><td>Reporte agregado con piso de 10 activaciones</td><td>Reporte nominal, o ningún reporte</td><td>Resuelve el conflicto estructural del canal: el empleador necesita una métrica para renovar y el colaborador necesita invisibilidad. En un área chica, un agregado de 3 ya delata.</td></tr>
+<tr class="key"><td>Comisión contra primer pago efectivo, no contra registro</td><td>Pagar por alta registrada</td><td>Acota el CAC por contrato y autoselecciona a quién invita el referidor. Él mismo lo prefirió: «si me pagas por registro, termino mandándoselo a todo el mundo y me convierto en la pesada del WhatsApp».</td></tr>
+<tr><td>Recompensa bilateral declarada dentro del texto</td><td>Incentivo solo al referidor</td><td>El incentivo oculto crea un pasivo de reputación: «no quiero que mi gente piense que gané con ellos». Declararlo lo neutraliza.</td></tr>
+<tr><td>No nombrar el rol en el mensaje al cliente</td><td>Programa «Socio Referidor» con marca propia</td><td>Nombrar el rol convierte un acto social en una obligación de comisionista y desactiva la motivación real, que era contar el logro.</td></tr>
+<tr><td>Contabilizar el mes sin costo como S/ 12 de CAC</td><td>Tratarlo como incentivo sin costo</td><td>Es margen que no se cobra. La alternativa dejaba números visiblemente mejores, y cualquier evaluador financiero detecta que se regaló margen sin contarlo.</td></tr>
+<tr><td>Juzgar el experimento 2 por CAC amortizado</td><td>Juzgarlo por el CAC de 30 días</td><td>El convenio se firma una vez y sirve meses. A 30 días ningún convenio puede amortizar su costo de firma, así que esa lectura mata canales buenos por construcción.</td></tr>
+<tr><td>Tope de comisiones con cálculo del tramo adicional</td><td>Dejar el canal de referidos sin tope</td><td>En el escenario alto la demanda llega a 328 referidos y el presupuesto solo alcanza para 28. El modelo lo detecta y calcula cuánto pedir: S/ 5.092. Es un riesgo que se quiere tener, pero controlado.</td></tr>
+<tr><td>Excel nativo sin macros</td><td>Macro VBA o Power Query</td><td>Un archivo .xlsm lo bloquean muchos correos corporativos, y el enunciado pide fórmulas visibles. La automatización vive en el panel de parámetros, no en código oculto.</td></tr>
+<tr><td>Pegar las conversaciones completas dentro del Excel</td><td>Solo enlazarlas</td><td>El enunciado pide verificar que se puedan leer. Un enlace que no abre incumple el requisito, así que la redundancia es barata y el riesgo no.</td></tr>
+</table>
+
+<h2>7. Glosario, para no titubear</h2>
+<table>
+<tr><th style="width:22%">Término</th><th style="width:78%">Cómo definirlo en una frase si te lo preguntan</th></tr>
+<tr><td><b>CAC incremental</b></td><td>Costo total del experimento dividido entre los pagos que <i>causó</i>, no entre los pagos que ocurrieron. La diferencia entre ambos es el grupo de control.</td></tr>
+<tr><td><b>Holdout</b></td><td>Grupo elegido al azar que no recibe nada, para poder medir qué habría pasado sin campaña. Es el contrafactual.</td></tr>
+<tr><td><b>Incrementalidad</b></td><td>La parte del resultado que no habría ocurrido sin la intervención. Es lo que se paga y lo que se debe reportar.</td></tr>
+<tr><td><b>LTV de margen</b></td><td>Margen total que deja un cliente durante su vida, no ingreso. Aquí S/ 12 al mes por 2 meses.</td></tr>
+<tr><td><b>Factor k</b></td><td>Referidos que llegan a pagar por cada comprador de la generación anterior. Con k menor a 1 el bucle decae; con k mayor o igual a 1 se autosostiene.</td></tr>
+<tr><td><b>Margen después de adquisición</b></td><td>Margen incremental menos el costo del experimento. Es lo que de verdad queda.</td></tr>
+<tr><td><b>CAC amortizado</b></td><td>CAC calculado repartiendo los costos que se pagan una sola vez entre los meses que efectivamente sirven.</td></tr>
+<tr><td><b>Plantilla de utilidad vs. marketing</b></td><td>Categorías de mensaje de WhatsApp Business con precios distintos. La de utilidad informa al usuario sobre algo suyo; la de marketing promociona. Es el supuesto más sensible del plan.</td></tr>
+</table>
+
+<div class="foot">
+Víctor Waldir Morales Mallaupoma · victor.moramall@gmail.com · linkedin.com/in/victor-morales21<br>
+Documento de apoyo para la defensa del caso. Todas las cifras provienen del libro <i>Matriz_Experimentos_Reevalua_Victor_Morales.xlsx</i>,
+escenario base, y están verificadas contra él. Información sobre Reevalúa de fuentes públicas. Perfiles de consumidor ficticios. Gasto simulado.
+</div>
+</body></html>
