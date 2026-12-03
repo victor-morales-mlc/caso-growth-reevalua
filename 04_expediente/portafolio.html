@@ -1,0 +1,711 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><title>Expediente de proyecto — Matriz de experimentos Reevalúa+</title>
+<style>
+@page { size: A4; margin: 17mm 15mm 16mm 15mm; }
+* { box-sizing: border-box; }
+body { font-family: Arial, Helvetica, sans-serif; font-size: 9.6pt; line-height: 1.5; color: #1a1a1a; margin:0; }
+h1 { font-size: 19pt; color:#1F3864; margin:0 0 2mm 0; line-height:1.2; }
+h2 { font-size: 13pt; color:#fff; background:#1F3864; padding:2.4mm 3mm; margin:9mm 0 4mm 0; page-break-after:avoid; }
+h3 { font-size: 10.8pt; color:#1F3864; margin:6mm 0 2mm 0; page-break-after:avoid; border-bottom:1.2pt solid #D9E2F3; padding-bottom:1mm; }
+h4 { font-size: 9.8pt; color:#1F3864; margin:4mm 0 1.5mm 0; page-break-after:avoid; }
+p { margin:0 0 2.6mm 0; text-align:justify; }
+ul,ol { margin:0 0 2.6mm 0; padding-left:5.5mm; }
+li { margin-bottom:1.2mm; text-align:justify; }
+table { width:100%; border-collapse:collapse; margin:0 0 4mm 0; font-size:8.2pt; page-break-inside:auto; }
+th { background:#D9E2F3; color:#1F3864; text-align:left; padding:1.6mm 2mm; border:0.5pt solid #9aa5b8; font-weight:bold; vertical-align:top; }
+td { padding:1.6mm 2mm; border:0.5pt solid #bfbfbf; vertical-align:top; }
+tr { page-break-inside:avoid; }
+.c { text-align:center; } .r { text-align:right; }
+.key { background:#FFF2CC; } .tot { background:#E2EFDA; } .alert { background:#FCE4D6; } .grey { background:#F2F2F2; }
+.cover { height:258mm; display:flex; flex-direction:column; justify-content:center; }
+.cover .rule { height:3pt; background:#1F3864; width:48mm; margin:0 0 7mm 0; }
+.cover .sub { font-size:12pt; color:#1F3864; margin:0 0 9mm 0; font-weight:bold; }
+.cover .meta { font-size:9.6pt; line-height:1.9; }
+.cover .box { border:0.9pt solid #1F3864; background:#F7F9FC; padding:5mm; margin-top:11mm; font-size:8.6pt; }
+.pb { page-break-before: always; }
+.lead { font-size:10.4pt; background:#F7F9FC; border-left:3pt solid #1F3864; padding:3.5mm 4mm; margin:0 0 4mm 0; }
+.find { border:0.9pt solid #1F3864; padding:3.5mm 4mm; margin:0 0 4mm 0; background:#FDFDFD; }
+.find .t { font-weight:bold; color:#1F3864; font-size:10pt; display:block; margin-bottom:1.6mm; }
+.chat { margin:0 0 4.5mm 0; border:0.5pt solid #c9d2e0; page-break-inside:avoid; }
+.chat .hd { background:#1F3864; color:#fff; padding:1.6mm 2.5mm; font-size:8.6pt; font-weight:bold; }
+.chat .me, .chat .ai, .chat .dec { padding:2.4mm 3mm; font-size:8.6pt; }
+.chat .me { background:#EDF1F8; border-bottom:0.5pt solid #c9d2e0; }
+.chat .ai { background:#EAF3EA; border-bottom:0.5pt solid #c9d2e0; }
+.chat .dec { background:#FFF2CC; }
+.chat .lbl { font-weight:bold; color:#1F3864; font-size:7.6pt; letter-spacing:0.4pt; display:block; margin-bottom:1mm; }
+.chat .disc { background:#FCE4D6; }
+.small { font-size:8pt; color:#555; }
+.foot { font-size:7.6pt; color:#666; border-top:0.5pt solid #ccc; padding-top:2mm; margin-top:6mm; }
+code { font-family:"Courier New",monospace; font-size:8.4pt; background:#f4f4f4; padding:0.4mm 1mm; }
+</style></head><body>
+
+<div class="cover">
+<div class="rule"></div>
+<h1>Expediente de proyecto</h1>
+<div class="sub">Matriz de experimentos de growth para las primeras suscripciones a Reevalúa+ en Perú</div>
+<div class="meta">
+<b>Autor:</b> Víctor Waldir Morales Mallaupoma<br>
+<b>Contexto:</b> Prueba en casa — proceso de selección para Gerente de Marketing de Crecimiento<br>
+<b>Organización convocante:</b> Reevalúa — Instacash Perú S.A.C.<br>
+<b>Fecha de elaboración:</b> 2 al 3 de diciembre de 2026<br>
+<b>Plazo del enunciado:</b> 48 horas<br>
+<b>Marco de documentación:</b> PMBOK® Guide, 8ª edición (PMI, noviembre de 2025)<br>
+<b>Contacto:</b> victor.moramall@gmail.com · linkedin.com/in/victor-morales21
+</div>
+<div class="box">
+<b>Qué es este documento y qué no es.</b> El entregable que pide el enunciado es una hoja de cálculo editable, y es el archivo
+<i>Matriz_Experimentos_Reevalua_Victor_Morales.xlsx</i> que acompaña a este expediente. Este documento es el anexo que registra
+<b>cómo se llegó a esa hoja</b>: el encuadre del problema, las decisiones tomadas con sus alternativas descartadas, las
+conversaciones completas con IA incluyendo los intentos que no funcionaron, los riesgos, y una corrección de fondo que
+tuve que hacerle a mi propio razonamiento a mitad del trabajo.
+<br><br>
+Lo escribí porque el correo de invitación dice que quieren ver <i>«cómo piensas, cómo decides y cómo trabajas con IA, más que
+un resultado perfecto»</i>. Un entregable final muestra el resultado; el rastro de decisiones muestra el criterio. Está ordenado
+bajo el marco del PMBOK 8 no como adorno metodológico, sino porque los siete dominios de desempeño de esa edición
+—gobernanza, alcance, cronograma, finanzas, interesados, recursos y riesgo— son exactamente las siete preguntas que hay
+que responder para que una matriz de experimentos sea ejecutable y no solo presentable.
+<br><br>
+<b>Advertencias de alcance:</b> toda la información sobre Reevalúa proviene de fuentes públicas. Los cuatro perfiles de
+consumidor usados en las simulaciones son ficticios. Todo el gasto es simulado. Las tasas de compra son supuestos propios,
+declarados como tales, a validar en el piloto.
+</div>
+</div>
+
+<div class="pb"></div>
+<h2>1. Resumen ejecutivo</h2>
+
+<div class="lead">
+El enunciado fija el LTV de margen en S/ 24. Con un umbral de LTV/CAC de 1,5x eso pone el techo de CAC en <b>S/ 16</b>, y
+un lead pagado en frío en Perú deja el CAC entre S/ 100 y S/ 800. <b>La conclusión que ordena todo el caso es que la
+adquisición pagada no puede ser el motor de las primeras suscripciones de Reevalúa+</b>, y que los tres experimentos tienen
+que apoyarse en las tres únicas palancas que respetan esa restricción: la base propia, la distribución prestada por una
+alianza y el pago por resultado.
+</div>
+
+<h3>1.1 Los tres experimentos</h3>
+<table>
+<tr><th style="width:4%">#</th><th style="width:21%">Experimento</th><th style="width:34%">Mecanismo y por qué respeta la restricción económica</th><th style="width:13%">Control</th><th class="c" style="width:9%">Costo</th><th class="c" style="width:9%">LTV/CAC</th><th class="c" style="width:10%">Veredicto</th></tr>
+<tr><td class="c"><b>1</b></td><td><b>Base libre por WhatsApp</b></td>
+<td>Reactiva a quien ya consultó su score gratis. Entrega el diagnóstico antes de nombrar el precio y vende el aviso de vencimiento, no el reporte. Costo marginal casi nulo porque el canal ya existe y el dato ya fue consentido.</td>
+<td>Holdout aleatorio del 20%, sin contacto</td><td class="c">S/ 735</td><td class="c tot"><b>1,86x</b></td><td class="c tot"><b>ESCALAR</b></td></tr>
+<tr><td class="c"><b>2</b></td><td><b>Alianza con empleadores</b></td>
+<td>El empleador avala el servicio pero no inscribe a nadie: la activación es anónima para él y no toca planilla. El costo fijo de firmar el convenio se reparte entre todos los conversos de los meses siguientes, porque el convenio es un activo reutilizable.</td>
+<td>Sedes o áreas no intervenidas de la misma empresa</td><td class="c">S/ 1.453</td><td class="c key"><b>1,30x</b><br><span class="small">amortizado</span></td><td class="c key"><b>AJUSTAR</b></td></tr>
+<tr><td class="c"><b>3</b></td><td><b>El comprador trae al siguiente</b></td>
+<td>Referidos con comisión pagada solo contra primer pago efectivo, con seguimiento de dos generaciones. El CAC queda acotado por contrato y no por pronóstico: es exactamente la comisión más la operación.</td>
+<td>Compradores elegibles sin invitación (20%)</td><td class="c">S/ 729</td><td class="c key"><b>1,40x</b><br><span class="small">variable</span></td><td class="c key"><b>AJUSTAR</b></td></tr>
+<tr class="grey"><td colspan="4"><b>Instrumentación y medición</b> — tablero de lectura, árbol de referidos y una sonda de CPL en medio pagado cuyo único fin es <i>medir</i> el costo real por lead, no adquirir</td><td class="c"><b>S/ 283</b></td><td colspan="2" class="c">—</td></tr>
+<tr class="grey"><td colspan="4"><b>Reserva (20%, exigida por el enunciado)</b></td><td class="c"><b>S/ 800</b></td><td colspan="2" class="c">—</td></tr>
+<tr class="tot"><td colspan="4"><b>TOTAL</b></td><td class="c"><b>S/ 4.000</b></td><td class="c"><b>1,55x</b><br><span class="small">en régimen</span></td><td class="c"><b>ESCALAR</b></td></tr>
+</table>
+<p class="small">Escenario base. El libro de cálculo trae los tres escenarios (bajo, base y alto) y recalcula todo al cambiar cualquier
+parámetro. «Amortizado» significa que el costo de firmar el convenio se reparte entre sus seis meses de vida útil; «variable»
+significa que se excluye el costo irrepetible de construir el programa de referidos; «en régimen» aplica las dos cosas al programa completo.</p>
+
+<h3>1.2 Los tres hallazgos</h3>
+
+<div class="find"><span class="t">Hallazgo 1 — En esta categoría, prometer menos vende más</span>
+Al simular los mensajes con un perfil ficticio de usuaria con deudas, la frase «negociamos tus deudas por ti» fue leída como
+el fraude informal de «limpieza de Infocorp» que circula en redes. La frase que bajó la desconfianza fue la contraria:
+<i>«no borramos registros, no garantizamos rebajas»</i>. El perfil lo dijo textualmente: <i>«el que me promete menos me da más
+confianza»</i>. Reevalúa ya hace esa renuncia en su web, por obligación regulatoria y por diseño. <b>La decisión de copy del caso
+es dejar de tratarla como letra chica y convertirla en titular.</b> Es además el mismo mecanismo que usan los cinco referentes del
+enunciado: tres de los cinco dedican una sección entera a la confianza y declaran explícitamente que el producto puede equivocarse.
+</div>
+
+<div class="find"><span class="t">Hallazgo 2 — El canal del empleador resuelve la desconfianza y crea un problema peor</span>
+Los dos perfiles rechazaron el beneficio ofrecido por su empresa, y ninguno lo hizo por precio ni por producto. Lo rechazaron
+porque <b>pedir el beneficio es, en sí mismo, confesar que estás endeudado</b>. El perfil de menor ingreso identificó un riesgo
+laboral concreto: maneja caja chica y temía que su jefe la asociara a endeudamiento. Declarar confidencialidad mientras el
+trámite pasa por Recursos Humanos fue descartado como contradictorio: <i>«es como decir que tu voto es secreto, pero para votar
+tienes que pedirle la cédula al jefe»</i>. <b>El rediseño es que la empresa avale y no inscriba.</b> Y del lado de la contraparte,
+la jefa de RRHH simulada no compra «bienestar financiero»: compra que le bajen los adelantos de sueldo y los descuentos
+judiciales que le llegan a planilla, y necesita una métrica agregada para poder renovar sin exponer a nadie.
+</div>
+
+<div class="find"><span class="t">Hallazgo 3 — Los referidos de Reevalúa+ no son un problema de adquisición, son un problema de retención</span>
+Con LTV de S/ 24, la comisión máxima que admite el canal para alcanzar 1,5x es de <b>S/ 14</b>. El perfil referidor simulado
+declaró que S/ 10 no le mueve un dedo y pidió entre S/ 25 y S/ 30, porque referir le cuesta reputación frente a sus proveedores
+comerciales. <b>Esa brecha no se cierra con mejor copy ni con más generaciones de referidos</b>, porque a cada referidor se le
+paga igual sea de la generación que sea: el factor k cambia el volumen, no el CAC unitario. Lo que sí la cierra es la retención.
+Con un mes más de vida del cliente el techo de comisión salta a <b>S/ 22</b>, y con dos meses más llega a los S/ 30 que el
+referidor pidió. Por eso el experimento 3 se corre como piloto instrumentado con comisión de S/ 15 y su umbral de escalamiento
+está amarrado a la retención del mes 3, no al CAC de los 30 días.
+</div>
+
+<h3>1.3 La recomendación</h3>
+<p>Escalar el experimento 1, que es el único que pasa su umbral con holgura. Ajustar el experimento 2 cambiando el <i>tamaño</i>
+de las empresas y no el mensaje, porque el modelo muestra que su palanca es el número de colaboradores por convenio y no la tasa
+de conversión. No escalar el experimento 3 hasta conocer la retención del mes 3. Y abrir un cuarto frente que el enunciado no
+pide: <b>retención</b>. Los tres experimentos comparten la misma restricción y ninguno la puede resolver por su cuenta; mover la
+vida del cliente de 2 a 3 meses sube el LTV de S/ 24 a S/ 36 y relaja el techo de CAC de S/ 16 a S/ 24, lo que vale más que
+cualquier optimización de copy en los tres experimentos juntos.</p>
+
+<div class="pb"></div>
+<h2>2. El marco: PMBOK 8 aplicado a una matriz de experimentos</h2>
+<p>La 8ª edición del PMBOK, publicada en noviembre de 2025, reorganiza la disciplina en <b>6 principios</b> (el «por qué»),
+<b>7 dominios de desempeño</b> (el «qué») y <b>5 áreas de enfoque</b> (el «cómo»: inicio, planificación, ejecución, monitoreo y
+control, y cierre), con 40 procesos no prescriptivos integrados en los dominios. Usé esa estructura porque los siete dominios
+son, traducidos a lenguaje de growth, las siete preguntas que distinguen una matriz ejecutable de una presentable.</p>
+
+<h3>2.1 Los siete dominios de desempeño, traducidos a este caso</h3>
+<table>
+<tr><th style="width:15%">Dominio (PMBOK 8)</th><th style="width:40%">Qué significa en una matriz de experimentos de growth</th><th style="width:45%">Dónde se resuelve</th></tr>
+<tr><td><b>Gobernanza</b></td><td>Quién decide qué, con qué número y en qué momento. Sin esto, un experimento se discute por opinión.</td><td>Umbrales de escalar / ajustar / parar por experimento, con veredicto automático. Registro de decisiones (§7.1) y control de cambios (§7.2).</td></tr>
+<tr><td><b>Alcance</b></td><td>Qué entra y qué no entra en los 30 días, y qué se declara como supuesto en lugar de inventarse.</td><td>§4.3 y §5.1. Siete supuestos declarados (S1 a S7) con su base y su sensibilidad.</td></tr>
+<tr><td><b>Cronograma</b></td><td>Cuándo se lanza y, sobre todo, <i>cuándo se lee</i>. Un experimento sin fecha de lectura no se cierra nunca.</td><td>§5.2. Calendario de 30 días con fecha de lanzamiento y fecha de lectura por experimento, más el análisis de qué parte de la segunda generación no cabe en la ventana.</td></tr>
+<tr><td><b>Finanzas</b></td><td>El techo de CAC, el reparto del presupuesto y la reserva. Es el dominio que en este caso determina el diseño entero.</td><td>§5.3 y la hoja Simulación del libro. Techo de CAC de S/ 16 derivado del LTV dado.</td></tr>
+<tr><td><b>Interesados</b></td><td>Quién gana y quién pierde con cada experimento. El experimento 2 tiene dos compradores con incentivos opuestos.</td><td>§5.4. El conflicto estructural entre empleador y colaborador se resuelve en el diseño del canal, no en el copy.</td></tr>
+<tr><td><b>Recursos</b></td><td>Quién ejecuta cada paso. Un experimento sin responsable nombrado no se ejecuta.</td><td>§5.5 y la columna «Responsable» de la matriz.</td></tr>
+<tr><td><b>Riesgo</b></td><td>Qué puede tumbar el plan y qué se hace al respecto antes de que pase.</td><td>§5.6. Registro de diez riesgos con probabilidad, impacto, respuesta y disparador.</td></tr>
+</table>
+
+<h3>2.2 Los seis principios, y cómo se aplican o se tensionan en este caso</h3>
+<table>
+<tr><th style="width:21%">Principio (PMBOK 8)</th><th style="width:79%">Cómo se aplicó, y dónde generó tensión</th></tr>
+<tr><td><b>Adoptar una visión holística</b></td><td>El hallazgo central del caso solo aparece si se mira el sistema completo y no cada experimento por separado: los tres comparten la misma restricción de LTV, y el canal de referidos no se arregla desde marketing porque su cuello de botella está en retención. Un análisis experimento por experimento habría concluido «subir la comisión» en lugar de «medir la retención».</td></tr>
+<tr><td><b>Centrarse en el valor</b></td><td>La métrica primaria del experimento 1 son los pagos <i>incrementales</i> y no los brutos. Es la diferencia entre reportar valor creado y reportar actividad. El holdout del 20% cuesta alcance, y se paga ese costo precisamente para poder distinguir una cosa de la otra.</td></tr>
+<tr><td><b>Incorporar la calidad</b></td><td>En la 8ª edición la calidad pasa a ser principio. Aquí se materializó en que ninguna celda de resultado del libro tiene números escritos a mano, en que el chequeo de presupuesto es automático, y en que las tres pruebas de sensibilidad se ejecutaron de verdad sobre el archivo en lugar de describirse.</td></tr>
+<tr><td><b>Ser un líder responsable</b></td><td>El punto §7.2 de este expediente documenta un error de razonamiento propio y su corrección. Dejarlo escrito es incómodo y es exactamente el punto: un registro de decisiones del que se borran los errores no sirve para decidir.</td></tr>
+<tr><td><b>Integrar la sostenibilidad</b></td><td>Es el principio que más tensión genera aquí, y conviene decirlo en lugar de maquillarlo. Reevalúa vende a personas endeudadas y el canal del experimento 2 llega a trabajadores de ingresos medios y bajos. La decisión de prohibir el descuento por planilla y de que el empleador no reciba datos individuales no es solo táctica de conversión: es la que evita que el producto se convierta en un mecanismo de presión laboral. El umbral de «parar» del experimento 3 incluye cualquier señal de que los referidores fuercen altas para cobrar comisión, y en ese caso se para el programa en lugar de recortar la comisión.</td></tr>
+<tr><td><b>Construir una cultura empoderada</b></td><td>Las columnas de la matriz están diseñadas para que cada experimento tenga un responsable nombrado y un umbral escrito de antemano, de modo que la decisión de parar no dependa de que alguien con jerarquía la autorice en el momento. El umbral acordado antes de ver el resultado es lo que permite que el equipo decida solo.</td></tr>
+</table>
+<p class="small">Fuente del marco: PMBOK® Guide, 8ª edición, Project Management Institute, publicada el 13 de noviembre de 2025.
+PMBOK es una marca registrada del PMI; este documento no está avalado por el PMI ni pretende certificar conformidad con el estándar.</p>
+
+<div class="pb"></div>
+<h2>3. Inicio — Acta de constitución del proyecto</h2>
+
+<table>
+<tr><th style="width:20%">Campo</th><th style="width:80%">Contenido</th></tr>
+<tr><td><b>Nombre del proyecto</b></td><td>Matriz de experimentos de growth para las primeras suscripciones a Reevalúa+ en Perú</td></tr>
+<tr><td><b>Origen</b></td><td>Invitación de Kelly Carla Sánchez Silva (Reevalúa) del 2 de diciembre de 2026, 7:15 p.m., a desarrollar la prueba en casa del proceso de selección para Gerente de Marketing de Crecimiento.</td></tr>
+<tr><td><b>Justificación</b></td><td>Reevalúa+ es una suscripción de lanzamiento: no existen conversiones propias de las cuales derivar tasas. El proyecto debe producir no solo una propuesta de tres experimentos, sino un instrumento que permita decidir con el resultado del piloto y una medición que distinga lo que la campaña causó de lo que habría pasado igual.</td></tr>
+<tr><td><b>Objetivo</b></td><td>Entregar una matriz de tres experimentos ejecutables en 30 días con S/ 4.000, con simulación de tres escenarios, atribución definida, descuento de incrementalidad y umbrales de decisión, más la documentación completa del proceso de razonamiento y del trabajo con IA.</td></tr>
+<tr><td><b>Entregables</b></td><td><b>1.</b> Libro de cálculo editable <i>Matriz_Experimentos_Reevalua_Victor_Morales.xlsx</i> (9 pestañas, 369 fórmulas, sin macros).<br><b>2.</b> Este expediente de proyecto en PDF.<br><b>3.</b> Repositorio con el expediente completo, los chats de IA y los scripts que regeneran el libro.</td></tr>
+<tr><td><b>Criterios de éxito del proyecto</b></td><td>(a) Cada requisito del enunciado tiene evidencia localizable, verificada en la trazabilidad de §7.3. (b) El libro abre sin errores de fórmula y recalcula al cambiar un parámetro. (c) El reparto del presupuesto cuadra exacto en S/ 4.000. (d) Las conversaciones de IA son legibles sin depender de un enlace externo. (e) Toda tasa supuesta está declarada como supuesto, con su sensibilidad.</td></tr>
+<tr><td><b>Fuera de alcance</b></td><td>Ejecutar los experimentos (el gasto es simulado). Acceder a datos internos de Reevalúa. Proponer cambios de precio o de producto, salvo la recomendación explícita de abrir un frente de retención, que se entrega como recomendación y no como experimento.</td></tr>
+<tr><td><b>Restricciones</b></td><td>S/ 4.000 incluida la reserva · 30 días de horizonte · 48 horas de plazo de entrega · solo información pública o ficticia · valores fijos del enunciado: precio S/ 20, margen S/ 12 al mes, 2 meses pagados, LTV de margen S/ 24.</td></tr>
+<tr><td><b>Autoridad del responsable</b></td><td>Autor único. Las decisiones de diseño son propias y quedan registradas en §7.1 con sus alternativas descartadas.</td></tr>
+</table>
+
+<h3>3.1 Supuestos declarados</h3>
+<p>El correo de invitación indica que, si el enunciado deja algún punto abierto, se puede asumir lo necesario dejándolo escrito
+como supuesto. Estos son los siete, ordenados por sensibilidad.</p>
+<table>
+<tr><th style="width:5%">#</th><th style="width:33%">Supuesto</th><th style="width:34%">Base sobre la que se asume</th><th style="width:28%">Sensibilidad</th></tr>
+<tr class="alert"><td class="c"><b>S3</b></td><td>La conversión espontánea a Plus, sin campaña, es de 0,4% mensual sobre la base libre activa.</td><td>No hay dato público. Se fija como supuesto explícito.</td><td><b>Muy alta.</b> Es el parámetro que decide si un experimento «funcionó». Por eso el experimento 1 lleva holdout aleatorio: el piloto lo mide en lugar de suponerlo.</td></tr>
+<tr class="alert"><td class="c"><b>S4</b></td><td>La plantilla de WhatsApp califica como categoría <i>utilidad</i> y el costo por mensaje es de S/ 0,12.</td><td>La web declara que el servicio opera por WhatsApp. El mensaje informa al usuario sobre su propia cuenta y sus propias deudas.</td><td><b>Muy alta.</b> Si se clasificara como <i>marketing</i> a S/ 0,25, el LTV/CAC del experimento 1 cae de 1,86x a 0,98x y deja de pagarse. Verificado en la prueba 1 de sensibilidad.</td></tr>
+<tr class="key"><td class="c"><b>S1</b></td><td>Existe una base propia de unos 4.500 usuarios de cuenta básica sin Plus, contactables por WhatsApp.</td><td>La web declara cuenta básica gratuita, score gratis y que «miles de personas» han usado el servicio.</td><td><b>Alta.</b> Con 2.000 usuarios el programa baja de 116 a 74 primeros pagos. La hoja recalcula al cambiar la celda.</td></tr>
+<tr><td class="c"><b>S2</b></td><td>Reevalúa+ es de lanzamiento reciente: se buscan las <i>primeras</i> suscripciones y no hay histórico de conversión propio.</td><td>Enunciado del caso.</td><td>Alta. Obliga a que toda tasa de compra sea supuesto a validar, no proyección de histórico.</td></tr>
+<tr><td class="c"><b>S5</b></td><td>Se pueden firmar 3 convenios con empleadores dentro de los 30 días.</td><td>«Reevalúa para empresas» ya existe como oferta pública.</td><td>Media. Es el riesgo de cronograma del experimento 2, no de conversión.</td></tr>
+<tr><td class="c"><b>S6</b></td><td>El margen de S/ 12 y los 2 meses pagados son iguales en todos los canales.</td><td>Enunciado del caso.</td><td>Baja (es dato dado). Se marca porque en la realidad el LTV variaría por canal, y probablemente sería mayor en el canal de empleadores.</td></tr>
+<tr><td class="c"><b>S7</b></td><td>Todos los importes en soles, sin IGV, gasto simulado.</td><td>Enunciado del caso.</td><td>Baja.</td></tr>
+</table>
+
+<div class="pb"></div>
+<h2>4. Planificación</h2>
+
+<h3>4.1 Alcance — desglose del trabajo</h3>
+<table>
+<tr><th style="width:8%">Paquete</th><th style="width:30%">Trabajo</th><th style="width:36%">Producto</th><th style="width:26%">Criterio de aceptación</th></tr>
+<tr><td class="c"><b>1</b></td><td>Investigación</td><td>Síntesis del sitio de Reevalúa, de los términos y la política pública, y de los cinco referentes, con el recurso adaptable identificado en cada uno.</td><td>Toda afirmación sobre Reevalúa rastreable a una fuente pública.</td></tr>
+<tr><td class="c"><b>2</b></td><td>Encuadre económico</td><td>Techo de CAC derivado del LTV dado y descarte razonado del medio pagado como motor.</td><td>El techo se calcula, no se afirma.</td></tr>
+<tr><td class="c"><b>3</b></td><td>Simulación de mensajes con IA</td><td>Tres conversaciones completas con cuatro perfiles ficticios, con intentos descartados y registro de reacción, cambio y razón por fila.</td><td>Cada fila de la matriz tiene al menos una reacción registrada y un cambio justificado.</td></tr>
+<tr><td class="c"><b>4</b></td><td>Modelo de simulación</td><td>Panel de parámetros y tres escenarios por experimento, con CAC, LTV/CAC y margen después de adquisición, fórmulas visibles.</td><td>Cero errores de fórmula; recalcula al cambiar un parámetro; presupuesto cuadra exacto.</td></tr>
+<tr><td class="c"><b>5</b></td><td>Árbol de dos generaciones</td><td>Mecanismo de referidos, campos de seguimiento y factor k por generación.</td><td>El árbol se reconstruye con los campos definidos, sin estimar la generación.</td></tr>
+<tr><td class="c"><b>6</b></td><td>Decisión</td><td>Prioridad con su razón, umbrales por experimento, reparto del presupuesto y siguiente tramo.</td><td>Veredicto automático a partir de los umbrales.</td></tr>
+<tr><td class="c"><b>7</b></td><td>Automatización y verificación</td><td>Tres pruebas de sensibilidad ejecutadas y nota de trabajo ahorrado.</td><td>Resultados reales del recálculo, no estimaciones.</td></tr>
+<tr><td class="c"><b>8</b></td><td>Expediente</td><td>Este documento y el repositorio.</td><td>Trazabilidad completa de requisitos.</td></tr>
+</table>
+
+<h3>4.2 Cronograma</h3>
+<h4>a) Elaboración de la prueba — las 48 horas</h4>
+<table>
+<tr><th style="width:12%">Área de enfoque<br>(PMBOK 8)</th><th style="width:30%">Actividad</th><th style="width:58%">Resultado y decisión asociada</th></tr>
+<tr><td><b>Inicio</b></td><td>Lectura del enunciado y del correo; encuadre del entregable</td><td>Se decide la entrega en tres piezas con jerarquía: el Excel como entregable obligatorio, el expediente en PDF como garantía de lectura sin fricción y el repositorio como capa de evidencia con historial. Decisión D-01.</td></tr>
+<tr><td><b>Planificación</b></td><td>Investigación de Reevalúa y de los cinco referentes; encuadre económico</td><td>Se descubre que Reevalúa+ cuesta S/ 20 con seguimiento por WhatsApp y que la cuenta básica es gratuita, lo que identifica la base libre como el activo de adquisición más barato. Se deriva el techo de CAC de S/ 16 y se descarta el medio pagado como motor. Decisión D-02.</td></tr>
+<tr><td><b>Ejecución</b></td><td>Simulación de los mensajes con perfiles ficticios</td><td>Tres conversaciones, cinco intentos descartados, tres rediseños de experimento. Decisiones D-03 a D-07 y D-11.</td></tr>
+<tr><td><b>Ejecución</b></td><td>Construcción del modelo y del libro de cálculo</td><td>Nueve pestañas, 369 fórmulas. Al modelar el canal de referidos se detecta y corrige un error de razonamiento propio. Control de cambios §7.2.</td></tr>
+<tr><td><b>Monitoreo y control</b></td><td>Pruebas de sensibilidad y verificación</td><td>Tres pruebas ejecutadas; se identifica el supuesto S4 como el riesgo principal del plan; se detecta y corrige un desfase de referencias de columna en la hoja Léeme.</td></tr>
+<tr><td><b>Cierre</b></td><td>Expediente, trazabilidad y entrega</td><td>Verificación de los 28 requisitos del enunciado contra su evidencia (§7.3).</td></tr>
+</table>
+
+<h4>b) Ejecución de los experimentos — los 30 días</h4>
+<table>
+<tr><th style="width:10%">Día</th><th style="width:30%">Experimento 1</th><th style="width:30%">Experimento 2</th><th style="width:30%">Experimento 3</th></tr>
+<tr><td><b>1 – 3</b></td><td>Audiencia en SQL, marcado del holdout, calendario de vencimientos, aprobación de las dos plantillas.</td><td rowspan="2">Cierre de 3 convenios. Reunión de 20 minutos con RRHH enfocada en adelantos de sueldo y descuentos judiciales. Por escrito: sin planilla, sin acceso a datos, reporte agregado con piso de 10.</td><td>Construcción de códigos por usuario, árbol de referidos, disparador por hito y aviso automático al referidor.</td></tr>
+<tr><td><b>4 – 5</b></td><td class="key"><b>Lanzamiento.</b> Variantes A y B a mitades iguales, en tandas de 600.</td><td>—</td></tr>
+<tr><td><b>6</b></td><td class="key"><b>Primera lectura (48 h).</b> Tasa de respuesta por variante.</td><td>Despliegue en sedes de tratamiento; nada en sedes de control.</td><td class="key"><b>Lanzamiento.</b> El pedido se dispara por hito de valor, no por fecha.</td></tr>
+<tr><td><b>7 – 18</b></td><td>Seguimiento a 72 h a quien respondió y no pagó.</td><td>Monitoreo de que ningún RRHH empiece a inscribir por su cuenta: es el riesgo de ejecución del experimento.</td><td>Pago a 72 h de cada primer pago y aviso al referidor.</td></tr>
+<tr><td><b>19 – 29</b></td><td>Acumulación y control de reportes de spam.</td><td>Medición de activaciones por sede.</td><td>Acumulación de la generación 1.</td></tr>
+<tr><td><b>30</b></td><td class="tot"><b>Lectura de decisión</b> contra el holdout.</td><td class="tot"><b>Lectura de decisión:</b> activación por sede y entrega del agregado a RRHH.</td><td class="tot"><b>Lectura de k</b> de la generación 1; la generación 2 se proyecta.</td></tr>
+<tr><td><b>48</b></td><td colspan="2">—</td><td class="alert"><b>Confirmación de la generación 2.</b> No cabe en los 30 días: el rezago observado entre primer pago y disposición a referir fue de 18 días.</td></tr>
+</table>
+
+<h3>4.3 Finanzas</h3>
+<h4>a) La restricción que ordena el caso</h4>
+<table>
+<tr><th style="width:26%">Umbral de LTV/CAC</th><th style="width:20%">CAC máximo</th><th style="width:54%">Interpretación</th></tr>
+<tr><td>3,0x</td><td class="c">S/ 8,00</td><td>Canal escalable con holgura.</td></tr>
+<tr><td>2,0x</td><td class="c">S/ 12,00</td><td>Canal sano.</td></tr>
+<tr class="key"><td><b>1,5x — umbral fijado para escalar</b></td><td class="c"><b>S/ 16,00</b></td><td><b>Por debajo de 1,5x no hay holgura para absorber el error de medición de un piloto de 30 días.</b></td></tr>
+<tr><td>1,0x</td><td class="c">S/ 24,00</td><td>Recupera el margen, no genera utilidad.</td></tr>
+<tr class="alert"><td>Menor a 1,0x</td><td class="c">Mayor a S/ 24</td><td>Destruye margen en cada venta.</td></tr>
+</table>
+<p>Un lead pagado en frío en Perú cuesta del orden de S/ 3 a S/ 8, y una conversión de lead frío a primer pago de entre 1% y 3%
+deja el CAC entre S/ 100 y S/ 800: entre 6 y 50 veces por encima del techo. <b>De ahí que el medio pagado entre en el plan una
+sola vez, con S/ 283, y no para adquirir sino para medir el CPL real de Reevalúa</b>, que hoy es un número que nadie tiene.</p>
+
+<h4>b) Reparto del presupuesto y criterio</h4>
+<table>
+<tr><th style="width:26%">Destino</th><th class="c" style="width:12%">Monto</th><th class="c" style="width:8%">%</th><th style="width:54%">Criterio</th></tr>
+<tr><td>Experimento 1 — base libre</td><td class="r">S/ 734,80</td><td class="c">18,4%</td><td>El canal con mejor LTV/CAC recibe el gasto que puede absorber sin degradar la lectura. Su límite no es el presupuesto: es el tamaño de la base contactable.</td></tr>
+<tr><td>Experimento 2 — empleadores</td><td class="r">S/ 1.453,20</td><td class="c">36,3%</td><td>La partida más grande, porque incluye la firma de 3 convenios —inversión en un activo reutilizable— más el mes sin costo otorgado, contabilizado como costo de adquisición.</td></tr>
+<tr><td>Experimento 3 — referidos</td><td class="r">S/ 729,05</td><td class="c">18,2%</td><td>Acotado por el tope de comisiones. Deliberadamente pequeño: es un piloto para medir k y retención, no un canal para escalar todavía.</td></tr>
+<tr><td>Instrumentación y medición</td><td class="r">S/ 282,95</td><td class="c">7,1%</td><td>Saldo del asignable. Tablero de lectura, árbol de referidos y la sonda de CPL en medio pagado.</td></tr>
+<tr><td>Reserva</td><td class="r">S/ 800,00</td><td class="c">20,0%</td><td>Exigida por el enunciado. Primer uso previsto: ampliar el experimento 1 si pasa su umbral, porque es el canal con mejor retorno marginal.</td></tr>
+<tr class="tot"><td><b>TOTAL</b></td><td class="r"><b>S/ 4.000,00</b></td><td class="c"><b>100%</b></td><td><b>Cuadra exacto. El libro trae un chequeo automático que avisa, con el monto del exceso, si al cambiar un parámetro el plan se pasa.</b></td></tr>
+</table>
+
+<h4>c) Una decisión de contabilidad que castiga mis propios números</h4>
+<p>El «primer mes sin costo» de los experimentos 2 y 3 se modela como <b>costo de adquisición de S/ 12</b>, porque es margen que
+no se cobra. La alternativa —tratarlo como incentivo gratuito— dejaba los números visiblemente mejores. Se descartó porque un
+evaluador financiero detecta de inmediato que se regaló margen y no se contó, y porque el CAC del experimento 2 pasa de
+parecer bueno a mostrar lo que realmente es. Decisión D-04.</p>
+
+<div class="pb"></div>
+<h3>4.4 Interesados</h3>
+<table>
+<tr><th style="width:17%">Interesado</th><th style="width:28%">Qué quiere</th><th style="width:28%">Qué le preocupa</th><th style="width:27%">Cómo lo atiende el diseño</th></tr>
+<tr><td><b>Reevalúa</b> (área comercial)</td><td>Primeras suscripciones a Plus con S/ 4.000 y aprender qué canal sirve.</td><td>Gastar el presupuesto sin saber qué funcionó.</td><td>Holdout y grupos de control en los tres experimentos. La métrica primaria son pagos incrementales, no brutos.</td></tr>
+<tr><td><b>Usuario de cuenta básica</b> (perfil con mora o rechazo)</td><td>Entender por qué lo rechazaron y dejar de atrasarse.</td><td>Que le vendan humo, como los que «limpian Infocorp».</td><td>Diagnóstico gratis antes del precio y renuncia explícita a prometer resultados, convertida en titular.</td></tr>
+<tr><td><b>Usuario al día</b> (perfil con meta)</td><td>Llegar antes a su meta de ahorro.</td><td>Que lo traten como si tuviera un problema que no tiene.</td><td>Variante B del mensaje: meta y plazo en lugar de deuda y negociación. Partición por motivación, no por demografía.</td></tr>
+<tr><td><b>Colaborador de empresa con convenio</b></td><td>Ordenarse sin que su empleador lo sepa.</td><td>Quedar señalado como endeudado en su trabajo; que la empresa vea sus deudas; riesgo sobre su puesto si maneja valores.</td><td>La empresa avala pero no inscribe. Activación anónima por palabra clave. Prohibición de descuento por planilla escrita en el convenio.</td></tr>
+<tr><td><b>Jefatura de RRHH</b> (quien firma)</td><td>Un beneficio sin costo que le baje adelantos de sueldo y descuentos judiciales en planilla.</td><td>Quedar como responsable si algo sale mal; no tener un número para llevar a su gerente general.</td><td>Venta sobre su dolor operativo, no sobre bienestar. Reporte agregado mensual con piso mínimo de 10 activaciones.</td></tr>
+<tr><td><b>Suscriptor referidor</b></td><td>Contar su logro y ganar algo por recomendar.</td><td>Que referir lo delate como endeudado ante proveedores y le cierre su línea de crédito comercial; quedar como vendedor.</td><td>Logro reencuadrado de «ordena tus deudas» a «bájale la cuota». Mensaje pre-redactado con la comisión declarada dentro. Nunca se le nombra «Socio Referidor» en el mensaje.</td></tr>
+<tr><td><b>Entidades financieras aliadas</b></td><td>Volumen de solicitudes con buen perfil.</td><td>Que la marca prometa aprobaciones que ellas no darán.</td><td>El mensaje nunca promete aprobación ni rebaja, en línea con lo que la propia web de Reevalúa declara.</td></tr>
+</table>
+<p class="small"><b>El conflicto estructural del experimento 2.</b> El empleador necesita datos para justificar la inversión y el
+colaborador necesita invisibilidad para participar. Son incompatibles tal como se plantea normalmente el canal. Se resuelve con
+un reporte agregado con piso mínimo de 10 activaciones, que da métrica de renovación sin permitir identificar a nadie: en un área
+pequeña, un agregado de 3 ya delata a quién se refiere. Ese piso salió de la propia simulación con el perfil de RRHH.</p>
+
+<h3>4.5 Recursos</h3>
+<table>
+<tr><th style="width:20%">Rol</th><th style="width:38%">Responsabilidad</th><th style="width:42%">Carga estimada en los 30 días</th></tr>
+<tr><td><b>Growth</b> (yo)</td><td>Diseño de los tres experimentos, redacción de mensajes, cierre de convenios, lectura y decisión del día 30.</td><td>Dedicación principal. Es el rol que no se delega, porque la lectura de incrementalidad es donde se cometen los errores que invalidan un experimento.</td></tr>
+<tr><td><b>Analista de datos</b></td><td>Construcción de la audiencia, marcado del holdout, tablero de lectura y reporte agregado por sede.</td><td>Alta en los días 1-3 y 28-30; baja en el medio.</td></tr>
+<tr><td><b>Desarrollo</b></td><td>Códigos por referidor, árbol de dos generaciones, disparador por hito de valor y automatización del aviso y del pago.</td><td>Concentrada en los días 1-5. Es lo que permite que el costo de operación por pago sea de S/ 2 y no de S/ 10.</td></tr>
+<tr><td><b>Atención por WhatsApp</b></td><td>Respuestas entrantes del experimento 1 y activaciones del experimento 2.</td><td>Pico a las 48 h del envío. Es el cuello de botella real: por eso el envío va en tandas de 600 y no completo.</td></tr>
+<tr><td><b>Diseño</b></td><td>Plantillas de WhatsApp, afiche de comedor y materiales del convenio.</td><td>Días 1-3 y 10-12.</td></tr>
+<tr><td><b>Jefatura comercial</b></td><td>Firma de los convenios con empleadores.</td><td>Puntual: tres reuniones de cierre.</td></tr>
+<tr><td><b>Finanzas</b></td><td>Validación de los pagos de comisión a referidores.</td><td>Semanal, baja.</td></tr>
+</table>
+
+<h3>4.6 Riesgos</h3>
+<table>
+<tr><th style="width:5%">ID</th><th style="width:27%">Riesgo</th><th class="c" style="width:7%">Prob.</th><th class="c" style="width:7%">Imp.</th><th style="width:34%">Respuesta planificada</th><th style="width:20%">Disparador</th></tr>
+<tr class="alert"><td class="c"><b>R-01</b></td><td>La plantilla de WhatsApp se clasifica como <i>marketing</i> y no como <i>utilidad</i>, duplicando el costo por mensaje.</td><td class="c">Media</td><td class="c"><b>Alto</b></td><td><b>Mitigar y vigilar.</b> Redactar la plantilla alrededor de datos de la propia cuenta del usuario. Probar una sola plantilla antes del envío masivo y confirmar la categoría asignada. Si se clasifica como marketing, el LTV/CAC cae a 0,98x: se detiene el envío y se rediseña el mensaje antes de gastar el presupuesto.</td><td>Categoría asignada en la aprobación de la plantilla.</td></tr>
+<tr class="alert"><td class="c"><b>R-08</b></td><td>La retención real es menor a los 2 meses que fija el enunciado.</td><td class="c">Media</td><td class="c"><b>Muy alto</b></td><td><b>Escalar.</b> Si la vida del cliente es menor a 2 meses, el techo de CAC baja de S/ 16 y los tres experimentos dejan de pagarse simultáneamente. No es un riesgo de marketing: es el que justifica abrir el frente de retención en paralelo desde el día 1.</td><td>Cohorte del mes 2 con retención menor al 70%.</td></tr>
+<tr class="key"><td class="c"><b>R-02</b></td><td>La base libre contactable es mucho menor que los 4.500 supuestos.</td><td class="c">Media</td><td class="c">Alto</td><td><b>Aceptar y recalcular.</b> La hoja recalcula al cambiar una celda. Con 2.000 usuarios el programa baja de 116 a 74 primeros pagos y el experimento 1 queda en 1,52x: sigue pasando, con menos holgura.</td><td>Conteo real de la audiencia en el día 1.</td></tr>
+<tr class="key"><td class="c"><b>R-05</b></td><td>Reportes de spam dañan la reputación del número de WhatsApp de Reevalúa.</td><td class="c">Baja</td><td class="c"><b>Muy alto</b></td><td><b>Evitar.</b> Envío en tandas de 600, solo a usuarios con relación previa y dato consentido, con exclusión de quienes pidieron no ser contactados. Umbral de parada: más de 3 reportes por cada 1.000 envíos. El canal propio vale más que el resultado de un experimento.</td><td>Tasa de reportes por tanda.</td></tr>
+<tr><td class="c"><b>R-03</b></td><td>No se firma ningún convenio dentro de los 30 días.</td><td class="c">Media</td><td class="c">Medio</td><td><b>Mitigar.</b> Pre-identificar seis empresas ancla para firmar tres. Es riesgo de cronograma, no de conversión, y por eso la métrica de decisión del experimento 2 a 30 días es la activación y no el CAC.</td><td>Ningún convenio firmado al día 12.</td></tr>
+<tr><td class="c"><b>R-04</b></td><td>Una empresa condiciona la firma al descuento por planilla.</td><td class="c">Alta</td><td class="c">Medio</td><td><b>Rechazar.</b> No se firma. El descuento por planilla es lo que expone al colaborador y lo que destruye la confianza del canal, y además es lo que hizo que la jefa de RRHH simulada se negara a firmar con un proveedor anterior.</td><td>Solicitud explícita en la negociación.</td></tr>
+<tr><td class="c"><b>R-06</b></td><td>Los referidores fuerzan altas para cobrar comisión.</td><td class="c">Baja</td><td class="c">Alto</td><td><b>Evitar por diseño.</b> La comisión se paga solo contra primer pago efectivo cobrado, nunca contra registro. Si aun así aparece la señal, se para el programa en lugar de recortar la comisión.</td><td>Altas con cancelación antes del primer cobro por encima del 15%.</td></tr>
+<tr><td class="c"><b>R-07</b></td><td>El canal de referidos funciona más de lo que el presupuesto puede pagar.</td><td class="c">Media</td><td class="c">Medio</td><td><b>Aceptar con control.</b> Tope de comisiones y cálculo automático del tramo adicional requerido, que en el escenario alto llega a S/ 5.092. Es un riesgo que se quiere tener.</td><td>Celda de referidos no financiados mayor a cero.</td></tr>
+<tr><td class="c"><b>R-09</b></td><td>Leer pagos brutos como si fueran incrementales y declarar éxito donde no hubo efecto.</td><td class="c">Media</td><td class="c">Alto</td><td><b>Evitar.</b> Grupo de control obligatorio en los tres experimentos y la métrica primaria definida como incremental en la propia matriz. Es el error más común y el más caro, porque lleva a escalar un canal que no causó nada.</td><td>Ausencia de holdout válido al cerrar la lectura.</td></tr>
+<tr><td class="c"><b>R-10</b></td><td>Un colaborador se siente expuesto por el experimento 2 y presenta una queja.</td><td class="c">Baja</td><td class="c">Alto</td><td><b>Evitar.</b> La empresa no inscribe, no recibe listas y no accede a datos; la cláusula va arriba del correo y en negrita, no en letra chica. Reporte agregado con piso de 10.</td><td>Cualquier RRHH inscribiendo colaboradores por su cuenta.</td></tr>
+</table>
+
+<div class="pb"></div>
+<h2>5. Ejecución — Bitácora de trabajo con IA</h2>
+
+<p class="lead">El correo de invitación dice que quieren ver <i>cómo trabajo con IA</i>. Esta sección es el registro de ese trabajo:
+cada iteración con el prompt que la originó, el resultado que devolvió y la decisión que produjo. Incluye los intentos
+descartados y una corrección a mi propio razonamiento, porque son la parte que de verdad muestra el criterio.</p>
+
+<table>
+<tr><th style="width:22%">Dato</th><th style="width:78%">Detalle</th></tr>
+<tr><td><b>Operador</b></td><td>Víctor Waldir Morales Mallaupoma</td></tr>
+<tr><td><b>Herramienta</b></td><td>Claude (Anthropic), con acceso a navegación web y a un entorno de ejecución de código</td></tr>
+<tr><td><b>Sesión</b></td><td>Chat exclusivo abierto para esta prueba, 2 y 3 de diciembre de 2026</td></tr>
+<tr><td><b>Qué se delegó</b></td><td>Búsqueda y síntesis de fuentes públicas; actuación de los perfiles ficticios en las simulaciones de mensaje; construcción del libro de cálculo; ejecución de las pruebas de sensibilidad</td></tr>
+<tr><td><b>Qué no se delegó</b></td><td>El encuadre del problema; la elección de los tres experimentos y de la mezcla de riesgo; los umbrales de decisión; las decisiones de modelado contable; y la interpretación de lo que las simulaciones significan para el diseño</td></tr>
+<tr><td><b>Transcripciones completas</b></td><td>Pegadas íntegras en la pestaña «Chats de IA» del libro de cálculo, y en el repositorio del proyecto</td></tr>
+</table>
+
+<h3>5.1 Iteración 1 — Encuadre y decisiones de formato</h3>
+<div class="chat">
+<div class="hd">ITERACIÓN 1 · Antes de producir nada</div>
+<div class="me"><span class="lbl">PROMPT — VÍCTOR</span>
+Postulación importante. Necesito que esto sea profesional y que explote al máximo el archivo Excel, pero sobre todo quiero marcar
+la diferencia con la documentación de los chats y los prompts. Cada simulación y cada iteración que hagas para llegar al
+resultado, documéntala como un prompt y como conversación, con el resultado al costado. Y quiero que todo tenga estilo de
+proyecto, bajo el marco del PMBOK 8, no un trabajo cualquiera. Tengo dos opciones para el repositorio: GitHub, o armarlo en PDF
+como portafolio. Decide tú la mejor. Cualquier duda o consulta, hazme las preguntas: esas respuestas también van a influir en el
+ejercicio.</div>
+<div class="ai"><span class="lbl">RESULTADO</span>
+Se recomendó la entrega en tres piezas con jerarquía explícita, y se plantearon cuatro preguntas cuya respuesta cambiaba el
+diseño: el ángulo que el caso debía demostrar, la mezcla de riesgo de los tres experimentos, la tecnología de la automatización
+y el tratamiento del «primer mes sin costo».</div>
+<div class="dec"><span class="lbl">DECISIONES TOMADAS</span>
+<b>D-01.</b> Entrega en tres piezas: el Excel como entregable obligatorio; el expediente en PDF, porque un panel de marketing no
+necesariamente entra a un repositorio y si no leen los chats se incumple un requisito explícito; y el repositorio como capa de
+evidencia con historial de versiones. Se descartó «solo GitHub» por riesgo de acceso y «solo PDF» por perder la trazabilidad.<br>
+<b>D-03.</b> Mezcla de dos canales seguros y medibles más una apuesta, en lugar de tres canales seguros (poco diferenciador) o dos
+apuestas (riesgo de no obtener lectura en 30 días con S/ 4.000).<br>
+<b>D-04.</b> El mes sin costo se modela como costo de adquisición de S/ 12. Castiga los números propios y es lo correcto.<br>
+<b>Ángulo:</b> medición e incrementalidad como eje, apoyado en experiencia dirigiendo canales de socios y operaciones de call
+center de cobranza, y en gobierno de presupuesto por tramos.<br>
+<b>Automatización:</b> Excel nativo con panel de parámetros, sin macros, para que el archivo abra en cualquier correo corporativo
+y el evaluador pueda ver las fórmulas.</div>
+</div>
+
+<h3>5.2 Iteración 2 — Investigación y encuadre económico</h3>
+<div class="chat">
+<div class="hd">ITERACIÓN 2 · Fuentes públicas</div>
+<div class="me"><span class="lbl">PROMPT — VÍCTOR</span>
+Empieza por el sitio de Reevalúa: qué es, qué problema resuelve, si existe Reevalúa+, qué incluye, cuánto cuesta, qué mensajes
+usa y qué cifras públicas hay. Después revisa cómo cuentan su propuesta los cinco referentes que enlaza el enunciado y dime qué
+recurso concreto de cada uno es adaptable.</div>
+<div class="ai"><span class="lbl">RESULTADO</span>
+Reevalúa es Instacash Perú S.A.C. Reevalúa+ cuesta S/ 20 al mes e incluye reporte de deudas, metas, tareas y seguimiento por
+WhatsApp; la cuenta básica es gratuita y la consulta de score también. La web declara 166+ entidades, certificaciones ISO 27001 y
+SOC 2, y renuncia explícitamente a prometer descuentos, aprobaciones o mejoras de score. Los cinco referentes resultaron ser
+lanzamientos de agentes de IA, y el patrón común entre ellos es que los cinco venden la delegación de algo personal resolviendo
+el miedo del usuario no con más promesa, sino mostrando control y reconociendo límites.</div>
+<div class="dec"><span class="lbl">DECISIONES TOMADAS</span>
+<b>D-02.</b> Descartar el medio pagado como motor del plan. Con el LTV de S/ 24 que fija el enunciado y un umbral de 1,5x, el
+techo de CAC es S/ 16, y el CAC en frío en Perú queda entre S/ 100 y S/ 800. Los tres experimentos se diseñan sobre base propia,
+alianza y pago por resultado. El medio pagado entra una vez, con S/ 283, solo a medir el CPL.<br>
+<b>Hallazgo que fija el tono de todo el copy:</b> la cuenta básica gratuita y la consulta de score gratis significan que ya existe
+una base de usuarios con dato consentido. Es el activo de adquisición más barato que tiene la empresa y nadie lo está cobrando.<br>
+<b>Recurso adaptado en la fila prioritaria:</b> el par autonomía-control de Dots (cada «trabaja solo» acompañado de «tú apruebas»)
+más el CTA de acción mínima de Instinct.</div>
+</div>
+
+<h3>5.3 Iteraciones 3 a 5 — Simulación de los mensajes con perfiles ficticios</h3>
+<p>Se abrieron tres conversaciones, una por fila de la matriz, con cuatro perfiles ficticios construidos para tener motivaciones
+distintas: rechazo crediticio, consolidación para invertir en un negocio, orden con meta de ahorro, y dolor operativo de una
+jefatura de RRHH. Abajo van los turnos decisivos de cada una; las transcripciones completas, con todos los intentos descartados,
+están en la pestaña «Chats de IA» del libro.</p>
+
+<h4>Iteración 3 — Fila 1, base libre por WhatsApp</h4>
+<div class="chat">
+<div class="hd">CHAT-01 · Perfil P1, Jhoselyn Quispe (29, Lima, asistente administrativa, tres deudas, crédito rechazado)</div>
+<div class="me"><span class="lbl">PROMPT — MENSAJE V1 A PRUEBA</span>
+«Vimos que consultaste tu score. Tienes 3 deudas registradas por S/ 5.100. Con Reevalúa+ (S/ 20 al mes) te decimos cuál conviene
+pagar primero y <b>negociamos tus deudas por ti</b>. Nosotros hacemos el trabajo, tú apruebas cada paso. ¿Activo tu plan ahora?»</div>
+<div class="ai"><span class="lbl">REACCIÓN DEL PERFIL</span>
+«Apenas leo <i>negociamos tus deudas por ti</i> se me prende la alarma. Eso es lo mismo que dicen los de Facebook. Y después
+<i>¿activo tu plan ahora?</i> — o sea, lo primero que me pides es plata. Yo no te pedí un plan, yo entré a ver mi score. Lo que
+sí me detuvo fue el número: S/ 5.100. Nunca había visto mis tres deudas sumadas en un solo número.»</div>
+<div class="me"><span class="lbl">REPREGUNTA</span>¿Qué tendría que decirte el mensaje para que creas que no soy los de Facebook?</div>
+<div class="ai"><span class="lbl">RESPUESTA</span>
+«Que me digas qué <b>no</b> puedes hacer. Si me dices de frente <i>no te podemos borrar de ningún registro y no te garantizamos
+que te rebajen nada</i>, ahí sí me suena a empresa de verdad. Suena raro pero es así: el que me promete menos me da más confianza.»</div>
+<div class="me disc"><span class="lbl">INTENTO DESCARTADO — V2</span>
+Se probó anunciar el diagnóstico y cobrar por verlo: «te explicamos por qué te rechazaron… ¿quieres ver tu plan?». El perfil lo
+rechazó con más molestia que el V1: «me abriste la curiosidad y me cerraste la puerta. Es como el doctor que te dice <i>tienes
+algo</i> y te cobra la cita para decirte qué». <b>Descartado: el diagnóstico retenido como anzuelo genera rechazo, no curiosidad.</b></div>
+<div class="ai"><span class="lbl">V3 — ACEPTADO</span>
+Se entregó el dato primero y gratis («la de la tienda es la que más te está costando, esa va primero»), después el precio, y la
+renuncia en negrita. El perfil respondió: «me diste algo antes de pedirme algo… como me lo diste gratis, cuando me pidas los S/ 20
+voy a pensar <i>si lo gratis ya me sirvió, lo pagado capaz también</i>». Y sobre qué lo haría pagar hoy mismo: <b>«te avisamos
+antes de cada vencimiento. Si tú me evitas una sola mora al mes ya te pagaste los S/ 20 solo.»</b></div>
+<div class="me"><span class="lbl">PRUEBA DE RESISTENCIA — PERFIL OPUESTO (P3, Carmen, docente sin mora)</span>
+Se le envió el mismo V3 a un perfil al día, sin mora y sin rechazos.</div>
+<div class="ai"><span class="lbl">REACCIÓN</span>
+«Todo el mensaje me habla como si yo tuviera un problema que no tengo. Cuando me hablas de registros y de negociación me estás
+metiendo en un grupo al que no pertenezco, y eso hasta me ofende un poquito. <b>A mí no me vendas salir del hueco. Véndeme llegar
+antes.</b>»</div>
+<div class="dec"><span class="lbl">DECISIONES TOMADAS</span>
+<b>D-05.</b> Entregar diagnóstico real y gratuito en el mismo mensaje, antes de cualquier mención de precio.<br>
+<b>D-06.</b> Convertir la renuncia regulatoria en titular de confianza, no en letra chica.<br>
+<b>D-07.</b> Vender el <i>aviso antes del vencimiento</i> en lugar del «reporte de deudas»: el usuario calcula solo que evitar una
+mora paga la suscripción.<br>
+<b>D-11.</b> Partir la fila 1 en dos variantes <b>por motivación y no por demografía</b>: «orden de pago y aviso de vencimiento»
+para el perfil con mora o rechazo, y «meta y plazo» para el perfil al día. Esta variante no existía en el diseño original: la
+obligó la prueba de resistencia.<br>
+<b>D-10.</b> Holdout aleatorio del 20% sin contacto, para medir la tasa espontánea en lugar de asumirla.</div>
+</div>
+
+<h4>Iteración 4 — Fila 2, alianza con empleadores</h4>
+<div class="chat">
+<div class="hd">CHAT-02 · Perfiles P3 (docente), P1 (asistente administrativa) y P4 (Gabriela Paredes, jefa de RRHH, 320 colaboradores)</div>
+<div class="me"><span class="lbl">PROMPT — MENSAJE V1 A PRUEBA</span>
+Correo institucional anunciando el beneficio, con primer mes sin costo, cerrando con «inscripciones con el área de Recursos Humanos».</div>
+<div class="ai"><span class="lbl">REACCIÓN P3 (docente)</span>
+«Para entrar a esto tengo que ir a decirle a RRHH que quiero ayuda con mis finanzas. En mi colegio todo se sabe. Si me acerco a
+pedir el beneficio financiero, mañana alguien va a comentar que Carmen anda apretada de plata. Y yo no ando apretada, pero no
+importa, porque lo que la gente piensa no se corrige. <b>El problema no es pagar, es que me vean.</b>»</div>
+<div class="ai"><span class="lbl">REACCIÓN P1 (maneja caja chica) — el riesgo que no se veía</span>
+«En mi empresa el administrador ve los descuentos. Si levanto la mano para el beneficio financiero, le estoy diciendo a mi jefe
+que estoy endeudada. Y yo manejo caja chica a veces. ¿Sabes lo que es que tu jefe piense que la que maneja la caja chica está
+endeudada y atrasándose? Eso me puede costar el puesto. Nadie me lo va a decir en la cara, simplemente un día ya no me dan la
+llave.»</div>
+<div class="me disc"><span class="lbl">INTENTO DESCARTADO — V2</span>
+Se probó corregir solo la privacidad manteniendo que RRHH entregara el código de convenio. El perfil detectó la contradicción:
+«me dices que es confidencial y en el mismo correo me dices que vaya a RRHH a pedir un código. Es como decir <i>tu voto es
+secreto, pero para votar tienes que pedirle la cédula al jefe</i>». <b>Descartado: la política de datos no resuelve nada si el
+mecanismo de activación sigue exponiendo al colaborador. El problema no son los datos: es el acto observable de levantar la mano.</b></div>
+<div class="ai"><span class="lbl">V3 — ACEPTADO</span>
+La empresa avala y no inscribe; activación escribiendo una palabra clave al WhatsApp de Reevalúa; sin descuento por planilla;
+cláusula de no acceso a datos arriba y en negrita. «Lo que me desbloqueó fue <i>la empresa no te inscribe, no recibe listas y no
+puede consultar</i>. Y sobre todo que no pase por planilla, porque planilla es donde mi administrador mira. Lo que me terminó de
+convencer de que no es cualquier cosa es que mi empresa lo haya firmado. <b>Pero que el trámite no pase por mi empresa.</b>»</div>
+<div class="me"><span class="lbl">PROMPT — LA OTRA CARA DEL CANAL (P4, jefa de RRHH)</span>
+Te escribo de Reevalúa pidiendo 20 minutos para proponerte un convenio sin costo para la empresa. ¿Me das la reunión y qué me vas a pedir?</div>
+<div class="ai"><span class="lbl">RESPUESTA</span>
+«Nada de descuento por planilla: ya tuve un problema con una financiera que entró por convenio y después la gente venía a
+reclamarme a mí. Nunca más. Y necesito un número para mi gerente general, no puedo decirle <i>firmemos porque es bonito</i>. Te
+digo mi dolor real: tengo gente pidiendo adelanto de sueldo y he visto embargos y descuentos judiciales llegando a planilla. Eso
+me come tiempo. Si me ayudas a bajar eso, te firmo. Si me vienes a vender bienestar financiero en abstracto, te escucho los 20
+minutos y no pasa nada. <b>Ah, y si el beneficio es anónimo y no recibo listas, tampoco voy a poder reportar cuántos lo usan.
+Resuélveme eso.</b>»</div>
+<div class="me"><span class="lbl">REPREGUNTA</span>¿Te sirve un agregado sin nombres, tipo «87 colaboradores activaron este mes»?</div>
+<div class="ai"><span class="lbl">RESPUESTA</span>
+«Sí, y además me protege. Pero ponle un piso: si el agregado es 3 personas, en un área pequeña ya se adivina quién es. Dime que
+no reportas nada por debajo de 10 y firmo tranquila.»</div>
+<div class="dec"><span class="lbl">DECISIONES TOMADAS</span>
+<b>D-07b.</b> El empleador avala, no inscribe. Activación anónima por palabra clave directa a Reevalúa.<br>
+<b>D-08.</b> Prohibición del descuento por planilla escrita en el convenio, no como preferencia: es lo que bloquea la firma y lo
+que expone al colaborador.<br>
+<b>D-09.</b> Venta a RRHH sobre su dolor operativo (adelantos de sueldo, descuentos judiciales), no sobre bienestar financiero.<br>
+<b>D-12.</b> Reporte agregado al empleador con piso mínimo de 10 activaciones. Resuelve el conflicto estructural entre la métrica
+que el empleador necesita y la invisibilidad que el colaborador exige. <b>Este piso salió del propio perfil simulado, no del diseño.</b><br>
+<b>D-13.</b> Control por sedes o áreas no intervenidas de la misma empresa, en lugar de esperar otra empresa para comparar.<br>
+<b>Descartado:</b> el «primer mes sin costo» como titular. No movió a ninguno de los dos perfiles. Se mantiene porque reduce la
+fricción de la prueba, pero no se usa como argumento principal.</div>
+</div>
+
+<h4>Iteración 5 — Fila 3, el comprador trae al siguiente</h4>
+<div class="chat">
+<div class="hd">CHAT-03 · Perfiles P2 (Marco Ríos, taller mecánico en Arequipa, ya suscriptor) y P1 (como referida, generación 1)</div>
+<div class="me"><span class="lbl">PROMPT — MENSAJE V1 A PRUEBA</span>
+«¡Felicitaciones por tu acuerdo! Invita a tus amigos a Reevalúa+ y gana S/ 10 por cada uno que se suscriba. Comparte tu código.»</div>
+<div class="ai"><span class="lbl">REACCIÓN</span>
+«S/ 10 no me mueve un dedo. Y el problema más grande es otro: me estás pidiendo que le diga a mis conocidos que tengo deudas. Si
+le mando el código a mi proveedor de repuestos, él va a pensar <i>Marco está endeudado</i>, y eso me puede cerrar el crédito con
+él. Yo compro a 30 días. <b>Me estás ofreciendo S/ 10 por arriesgar mi línea de crédito.</b>»</div>
+<div class="me"><span class="lbl">REPREGUNTA</span>¿Y si el mensaje hablara de otra cosa en lugar de «ordena tus deudas»?</div>
+<div class="ai"><span class="lbl">RESPUESTA — EL REENCUADRE</span>
+«Esto es lo clave. Si dice <i>ordena tus deudas</i>, estoy diciendo que tengo deudas. Pero si dice <b>bájale la cuota</b>, estoy
+diciendo que soy vivo. ¿Me entiendes la diferencia? Lo primero es una debilidad, lo segundo es un dato bueno. A mí me encanta
+contar que me bajaron la cuota de 1.450 a 980. Eso lo cuento en la cerveza del viernes y quedo bien. <b>Dame algo que me haga
+quedar bien y lo reparto gratis.</b>»</div>
+<div class="me disc"><span class="lbl">INTENTO DESCARTADO — V2</span>
+Se probó subir el monto a S/ 30 y nombrar el rol: «conviértete en Socio Referidor Reevalúa y gana por cada suscripción».
+Rechazado: «ahí me volviste vendedor. Eso es un trabajo de comisionista y yo tengo un taller. Pusiste mi logro arriba y después
+me lo convertiste en una chamba. Me bajaste el ánimo». <b>Descartado: nombrar el rol convierte un acto social en obligación
+laboral y desactiva la motivación que sí existía, que era contar el logro. El nombre «Socio Referidor» queda solo como
+denominación interna del experimento y nunca aparece en el mensaje al cliente.</b></div>
+<div class="me disc"><span class="lbl">INTENTO DESCARTADO — V3</span>
+Se quitó el rol y se dejó el logro más el monto. Rechazado por una razón nueva: «si mi mecánico se entera de que yo gané S/ 30
+por meterlo, queda feo. Va a pensar que lo hice por la plata. <b>Yo no quiero que mi gente piense que gané con ellos.</b>»
+<b>Descartado: el incentivo unilateral al referidor crea un pasivo de reputación. El referidor no puede ser el único que gana.</b></div>
+<div class="ai"><span class="lbl">V4 — ACEPTADO</span>
+Recompensa bilateral, mensaje pre-redactado y la comisión confesada dentro del texto: «<i>yo bajé mi cuota con Reevalúa. Si entras
+con mi código te dan el primer mes sin costo. A mí me dan S/ 30 si te quedas. Te lo paso porque te sirve, no por los 30.</i>»
+Reacción: «esto sí lo mando hoy. Me escribiste el mensaje ya redactado y le pusiste adentro la parte incómoda. Ya no tengo que
+esconder nada. Y <i>esa es tu gestión</i> también me gustó: no me dijiste gracias a nosotros, me dijiste que fui yo.»</div>
+<div class="me"><span class="lbl">PROMPT — LA OTRA PUNTA (P1 como referida)</span>
+Ahora eres Jhoselyn y te escribe tu primo Marco, al que respetas porque le va bien, con ese mensaje.</div>
+<div class="ai"><span class="lbl">RESPUESTA — QUÉ CONVIERTE DE VERDAD</span>
+«Lo de los S/ 30 no me molestó, al contrario: que me lo diga él mismo me hace confiar más. Pero <b>lo que de verdad me convenció
+no fue el mes gratis. Fue que a Marco le funcionó.</b> Vengo de que me rechazaron un préstamo y nadie me explicó nada. Ver que a
+alguien que conozco le bajaron la cuota de verdad es distinto a que una empresa me diga que me puede ayudar.»</div>
+<div class="ai"><span class="lbl">SEGUNDA GENERACIÓN — 18 DÍAS DESPUÉS</span>
+«Sí lo reenvío, pero a menos gente que Marco y con más cuidado: a mi hermana y a dos amigas con las que ya hablamos de plata. Al
+grupo de la familia no. Y lo de los S/ 30 a mí sí me importa más que a Marco: para mí es la mitad del mes. <b>Pero mi mensaje no
+puede ser el de Marco. El de él es <i>bajé mi cuota</i>; lo mío es <i>no me he vuelto a atrasar</i>. Si me pones a decir que
+bajé una cuota estaría mintiendo y mis amigas me conocen.</b>»</div>
+<div class="me"><span class="lbl">REPREGUNTA</span>¿Te parece justo que te pague solo cuando tu referida haga su primer pago de verdad, no cuando se registre?</div>
+<div class="ai"><span class="lbl">RESPUESTA</span>
+«Justo, y me conviene. Si me pagaras por registro, terminaría mandándoselo a todo el mundo y me convierto en la pesada del
+WhatsApp. Pagándome por el que se queda, se lo mando solo a las que de verdad les va a servir. Prefiero tres que entren a veinte
+que me ignoren.»</div>
+<div class="dec"><span class="lbl">DECISIONES TOMADAS</span>
+<b>D-14.</b> Reencuadre del logro: de «ordena tus deudas» a «bájale la cuota». De debilidad a signo de astucia.<br>
+<b>D-15.</b> Recompensa bilateral y declarada dentro del texto, para eliminar el pasivo de reputación.<br>
+<b>D-16.</b> Nunca nombrar el rol en el mensaje al cliente.<br>
+<b>D-17.</b> Comisión pagada solo contra primer pago efectivo, nunca contra registro. El propio referidor prefiere ese diseño
+porque protege su reputación y autoselecciona a quién invita.<br>
+<b>D-18.</b> Plantilla de logro variable: el mensaje de la segunda generación se genera del logro real de ese usuario y nunca se
+hereda del referidor.<br>
+<b>D-19.</b> El pedido se dispara por hito de valor verificable, no por fecha de calendario.<br>
+<b>D-20.</b> Quitar el «primer mes sin costo» del brazo de referidos: la evidencia dice que el conversor fue la prueba social de
+un conocido, no el descuento. Esto baja el CAC del canal sin tocar la conversión.</div>
+</div>
+
+<div class="pb"></div>
+<h2>6. Monitoreo y control</h2>
+
+<h3>6.1 Control de cambios — la corrección de fondo del proyecto</h3>
+<div class="chat">
+<div class="hd alert" style="background:#C00000">CAMBIO CC-01 · Corrección de un error de razonamiento propio, a mitad del trabajo</div>
+<div class="me"><span class="lbl">LO QUE AFIRMÉ PRIMERO</span>
+Al cerrar la iteración 5 escribí, como conclusión del experimento 3: <i>«a S/ 30 de comisión el LTV/CAC de la primera generación
+es 0,80, y el canal solo se sostiene si existe la segunda generación. El seguimiento de dos generaciones no es un adorno del
+caso: es la prueba de rentabilidad del canal.»</i> Sonaba bien y encajaba con lo que el enunciado pedía.</div>
+<div class="ai"><span class="lbl">LO QUE APARECIÓ AL CONSTRUIR EL MODELO</span>
+Es falso. <b>El factor k no cambia el CAC unitario.</b> Cada referido que paga cuesta exactamente lo mismo —comisión más
+operación— sin importar de qué generación venga, porque a cada referidor se le paga igual. La segunda generación cambia el
+volumen, no la economía por unidad. Lo que sí hace es repartir el costo fijo de construir el programa entre más usuarios y bajar
+el CAC mezclado del plan completo, porque los costos fijos de los experimentos 1 y 2 se distribuyen entre más compradores.</div>
+<div class="dec"><span class="lbl">DECISIÓN Y CONSECUENCIA</span>
+Se corrigió la conclusión antes de que entrara al entregable, y la versión corregida resultó más fuerte que la original. Al
+despejar hacia atrás cuánto puede pagar el canal —<code>comisión máxima = LTV ÷ umbral − operación</code>— el techo queda en
+<b>S/ 14</b>, contra los S/ 25 a S/ 30 que el perfil referidor declaró necesitar. Esa brecha no se cierra con copy ni con
+generaciones: se cierra con retención. Con un mes más de vida del cliente el techo salta a S/ 22, verificado en la prueba 3 de
+sensibilidad.<br><br>
+<b>Efectos en el entregable:</b> la comisión bajó de S/ 30 a S/ 15 (D-21); la métrica de decisión del experimento 3 pasó del CAC
+a la dupla «factor k más retención del mes 3» (D-22); se agregó al libro la celda de comisión máxima admisible y la de meses de
+retención necesarios; y se añadió al cierre la recomendación de abrir un frente de retención que el enunciado no pedía (D-23).<br><br>
+<b>Por qué queda escrito.</b> Un registro de decisiones del que se borran los errores no sirve para decidir. Y en este caso el
+error era del tipo más peligroso: una conclusión que sonaba sofisticada, que encajaba con lo que el enunciado quería ver y que
+nadie habría cuestionado en una presentación.</div>
+</div>
+
+<h3>6.2 Registro de decisiones</h3>
+<table>
+<tr><th style="width:6%">ID</th><th style="width:30%">Decisión</th><th style="width:30%">Alternativa descartada</th><th style="width:34%">Razón</th></tr>
+<tr><td class="c">D-01</td><td>Entrega en tres piezas con jerarquía.</td><td>Solo repositorio; solo PDF.</td><td>Un repositorio sin acceso incumple el requisito de que los chats sean legibles; solo PDF pierde la trazabilidad de versiones.</td></tr>
+<tr class="key"><td class="c">D-02</td><td>Descartar el medio pagado como motor.</td><td>Destinar la mitad del presupuesto a Meta y Google.</td><td>El techo de CAC derivado del LTV dado es S/ 16; el CAC en frío queda entre S/ 100 y S/ 800.</td></tr>
+<tr><td class="c">D-03</td><td>Dos canales seguros más una apuesta.</td><td>Tres seguros; dos apuestas.</td><td>Tres seguros no diferencian; dos apuestas arriesgan no obtener lectura en 30 días con S/ 4.000.</td></tr>
+<tr><td class="c">D-04</td><td>El mes sin costo es costo de adquisición de S/ 12.</td><td>Tratarlo como incentivo sin costo.</td><td>Es margen que no se cobra. La alternativa dejaba mejores números y un evaluador financiero lo detecta.</td></tr>
+<tr><td class="c">D-05</td><td>Diagnóstico gratuito antes del precio.</td><td>Anunciar el diagnóstico y cobrar por verlo.</td><td>El perfil lo rechazó con más molestia que el mensaje original: abre curiosidad y cierra la puerta.</td></tr>
+<tr class="key"><td class="c">D-06</td><td>La renuncia a prometer resultados pasa a ser titular.</td><td>Dejarla como letra chica al final.</td><td>«El que me promete menos me da más confianza», en una categoría contaminada por el fraude de limpieza de Infocorp.</td></tr>
+<tr><td class="c">D-07</td><td>Vender el aviso de vencimiento, no el reporte.</td><td>Vender «reporte de deudas y seguimiento».</td><td>El usuario calcula solo que evitar una mora paga los S/ 20. El beneficio abstracto no se calcula.</td></tr>
+<tr class="key"><td class="c">D-08</td><td>El empleador avala pero no inscribe; sin planilla.</td><td>Inscripción por RRHH con cláusula de confidencialidad.</td><td>El acto de pedir el beneficio ya expone al colaborador, y el descuento por planilla bloquea la firma del convenio.</td></tr>
+<tr><td class="c">D-09</td><td>Vender a RRHH su dolor operativo.</td><td>Vender «bienestar financiero».</td><td>La jefatura simulada fue explícita: el bienestar en abstracto no le hace firmar nada.</td></tr>
+<tr><td class="c">D-10</td><td>Holdout aleatorio del 20% en el experimento 1.</td><td>Comparar contra el mes anterior.</td><td>Sin holdout no se puede separar el efecto de la campaña de la conversión espontánea, que es el supuesto más sensible del modelo.</td></tr>
+<tr><td class="c">D-11</td><td>Dos variantes de mensaje por motivación.</td><td>Un solo mensaje para toda la base.</td><td>El mensaje de deuda ofende al usuario sin mora: «no me vendas salir del hueco, véndeme llegar antes».</td></tr>
+<tr><td class="c">D-12</td><td>Reporte agregado con piso de 10 activaciones.</td><td>Reporte nominal; o ningún reporte.</td><td>Resuelve el conflicto entre la métrica que el empleador necesita y la invisibilidad que el colaborador exige.</td></tr>
+<tr><td class="c">D-13</td><td>Control por sedes no intervenidas.</td><td>Esperar una segunda empresa para comparar.</td><td>Permite leer incrementalidad dentro de los 30 días sin depender del ciclo de firma.</td></tr>
+<tr class="key"><td class="c">D-14</td><td>Reencuadre de «ordena tus deudas» a «bájale la cuota».</td><td>Mantener el marco de deuda.</td><td>Referir el marco de deuda tiene costo reputacional ante proveedores; el marco de astucia se reparte gratis.</td></tr>
+<tr><td class="c">D-15</td><td>Recompensa bilateral declarada en el texto.</td><td>Incentivo solo al referidor.</td><td>El incentivo oculto crea pasivo de reputación: «no quiero que mi gente piense que gané con ellos».</td></tr>
+<tr><td class="c">D-16</td><td>No nombrar el rol en el mensaje al cliente.</td><td>Programa «Socio Referidor» con marca propia.</td><td>Nombrar el rol convierte un acto social en obligación de comisionista y baja la motivación.</td></tr>
+<tr><td class="c">D-17</td><td>Comisión contra primer pago efectivo.</td><td>Comisión contra registro.</td><td>Acota el CAC por contrato y autoselecciona a quién invita el referidor. Él mismo prefirió ese diseño.</td></tr>
+<tr><td class="c">D-18</td><td>Plantilla de logro variable por generación.</td><td>Heredar el mensaje del referidor.</td><td>El perfil de la generación 2 no puede repetir un logro que no tuvo: «estaría mintiendo y mis amigas me conocen».</td></tr>
+<tr><td class="c">D-19</td><td>Pedido disparado por hito de valor.</td><td>Pedido en fecha de calendario.</td><td>La disposición a referir existe en el pico de valor, no en el día 15 del mes.</td></tr>
+<tr><td class="c">D-20</td><td>Quitar el mes sin costo del brazo de referidos.</td><td>Mantenerlo en los tres experimentos.</td><td>La evidencia dice que el conversor fue la prueba social de un conocido, no el descuento. Baja el CAC sin tocar la conversión.</td></tr>
+<tr class="alert"><td class="c">D-21</td><td>Comisión de referido en S/ 15, no S/ 30.</td><td>Pagar los S/ 30 que pidió el referidor.</td><td>Consecuencia de CC-01: el techo que admite un LTV de 2 meses es S/ 14.</td></tr>
+<tr class="alert"><td class="c">D-22</td><td>La métrica de decisión del experimento 3 es k más retención del mes 3.</td><td>Decidir por el CAC de los 30 días.</td><td>El CAC del canal está fijado por contrato: medirlo no informa nada. Lo que no se sabe es si el producto retiene.</td></tr>
+<tr class="alert"><td class="c">D-23</td><td>Recomendar abrir un frente de retención.</td><td>Limitarse a los tres experimentos pedidos.</td><td>Los tres comparten la restricción de LTV y ninguno la resuelve. Mover la retención de 2 a 3 meses vale más que optimizar los tres copys.</td></tr>
+<tr><td class="c">D-24</td><td>Juzgar el experimento 2 por CAC amortizado.</td><td>Juzgarlo por el CAC de 30 días.</td><td>El convenio se firma una vez y sirve meses. A 30 días ningún convenio puede amortizar su costo de firma.</td></tr>
+<tr><td class="c">D-25</td><td>Tope de comisiones con cálculo del tramo adicional.</td><td>Sin tope.</td><td>En el escenario alto la demanda de referidos excede el presupuesto: el modelo lo detecta y calcula cuánto pedir (S/ 5.092).</td></tr>
+<tr><td class="c">D-26</td><td>Pegar las conversaciones completas dentro del Excel.</td><td>Solo enlazarlas al repositorio.</td><td>El enunciado pide verificar que se puedan leer. Un enlace que no se abre incumple el requisito.</td></tr>
+<tr><td class="c">D-27</td><td>Excel nativo sin macros.</td><td>Macro VBA; Power Query.</td><td>Un .xlsm lo bloquean muchos correos corporativos, y el enunciado pide que las fórmulas queden visibles.</td></tr>
+</table>
+
+<h3>6.3 Verificación técnica del entregable</h3>
+<table>
+<tr><th style="width:34%">Control</th><th style="width:14%">Resultado</th><th style="width:52%">Evidencia</th></tr>
+<tr><td>Errores de fórmula en el libro</td><td class="c tot"><b>0 de 369</b></td><td>Recálculo completo del archivo. Ninguna celda devuelve #VALUE!, #REF!, #N/A ni #NAME?.</td></tr>
+<tr><td>Números escritos a mano en hojas de resultado</td><td class="c tot"><b>Ninguno</b></td><td>Todas las celdas de resultado son fórmulas que cuelgan del panel de la hoja Supuestos.</td></tr>
+<tr><td>El reparto del presupuesto cuadra en S/ 4.000</td><td class="c tot"><b>Exacto</b></td><td>Celda de chequeo automático en la pestaña Decisión: «SÍ, cuadra exacto».</td></tr>
+<tr><td>El libro recalcula al cambiar un parámetro</td><td class="c tot"><b>Verificado</b></td><td>Tres pruebas de sensibilidad ejecutadas sobre el archivo, documentadas en la pestaña Automatización.</td></tr>
+<tr><td>Compatibilidad de apertura</td><td class="c tot"><b>.xlsx</b></td><td>Sin macros, para que no lo bloquee ningún filtro de correo corporativo y las fórmulas queden visibles.</td></tr>
+<tr><td>Las conversaciones de IA son legibles sin enlace externo</td><td class="c tot"><b>Sí</b></td><td>Pegadas íntegras en la pestaña «Chats de IA»: 24 prompts, 24 respuestas, 5 intentos descartados y 3 registros de simulación.</td></tr>
+<tr class="key"><td>Referencias de columna citadas en el libro</td><td class="c key"><b>1 error<br>corregido</b></td><td>La hoja Léeme citaba las columnas de umbrales y veredicto corridas una posición. Detectado en la verificación final y corregido. Queda registrado porque el control sirve si reporta lo que encuentra.</td></tr>
+</table>
+
+<h3>6.4 Trazabilidad de requisitos</h3>
+<p>El enunciado contiene 28 requisitos verificables. Cada uno tiene su evidencia localizada en la pestaña <b>Léeme</b> del libro
+de cálculo, en el cuadro «Dónde se resuelve cada requisito del enunciado», con la pestaña y la columna exacta. Resumen por bloque:</p>
+<table>
+<tr><th style="width:24%">Bloque del enunciado</th><th class="c" style="width:12%">Requisitos</th><th style="width:64%">Dónde</th></tr>
+<tr><td>Formato del entregable</td><td class="c">2 / 2</td><td>Libro .xlsx editable, un experimento por fila, 40 columnas en 6 grupos.</td></tr>
+<tr><td>Idea y mensaje</td><td class="c">4 / 4</td><td>Matriz, columnas D a H: a quién le pasa qué, fuente pública citada, mensaje completo e hipótesis.</td></tr>
+<tr><td>Ejecución</td><td class="c">5 / 5</td><td>Matriz, columnas I a S: canal, audiencia, control, variante, tres pasos, responsable, costo y fechas de lanzamiento y de lectura.</td></tr>
+<tr><td>Métricas</td><td class="c">3 / 3</td><td>Matriz, columnas T a Y: atribución del primer pago, descuento de incrementalidad y espacio para comparar pronóstico con resultado real.</td></tr>
+<tr><td>Simulación</td><td class="c">4 / 4</td><td>Pestaña Simulación: tres escenarios, alcance y tasas con y sin campaña, pagos adicionales, ingresos, CAC, LTV/CAC, margen después de adquisición, fórmulas visibles.</td></tr>
+<tr><td>Decisión</td><td class="c">4 / 4</td><td>Matriz, columnas AI a AN, y pestaña Decisión: prioridad, umbrales, siguiente tramo y el mecanismo de dos generaciones.</td></tr>
+<tr><td>Construcción con IA</td><td class="c">4 / 4</td><td>Pestaña Chats de IA y §5 de este expediente: perfiles ficticios con motivaciones distintas, registro por fila de reacción, cambio y razón, conversaciones completas con intentos descartados.</td></tr>
+<tr><td>Repetibilidad</td><td class="c">1 / 1</td><td>Pestaña Automatización: panel de parámetros, tres pruebas de sensibilidad ejecutadas y nota de trabajo ahorrado.</td></tr>
+<tr><td>Investigación y referentes</td><td class="c">1 / 1</td><td>Pestaña Fuentes y columna F de la matriz, con el recurso adaptado señalado en la fila prioritaria.</td></tr>
+<tr class="tot"><td><b>Total</b></td><td class="c"><b>28 / 28</b></td><td><b>Con evidencia localizable en pestaña y columna.</b></td></tr>
+</table>
+
+<div class="pb"></div>
+<h2>7. Cierre</h2>
+
+<h3>7.1 Entregables finales</h3>
+<table>
+<tr><th style="width:30%">Entregable</th><th style="width:70%">Contenido</th></tr>
+<tr><td><b>Matriz_Experimentos_Reevalua_Victor_Morales.xlsx</b></td><td>Entregable principal. Nueve pestañas: Léeme, Matriz, Supuestos, Simulación, Referidos 2 generaciones, Decisión, Chats de IA, Automatización y Fuentes. 369 fórmulas, cero errores, sin macros.</td></tr>
+<tr><td><b>Este expediente (PDF)</b></td><td>Registro del proceso: encuadre, acta, planificación por dominios, bitácora de IA, control de cambios, 27 decisiones con sus alternativas descartadas, 10 riesgos y trazabilidad.</td></tr>
+<tr><td><b>Repositorio del proyecto</b></td><td>Expediente completo con historial de versiones: los tres chats en texto plano, la investigación previa, este documento y los scripts de Python que regeneran el libro de cálculo desde cero.</td></tr>
+</table>
+
+<h3>7.2 Lecciones aprendidas</h3>
+<table>
+<tr><th style="width:30%">Lección</th><th style="width:70%">De dónde salió y qué cambió</th></tr>
+<tr class="key"><td><b>La restricción económica debe resolverse antes de escribir el primer mensaje.</b></td><td>Calcular el techo de CAC fue lo primero, y eso descartó de entrada un canal completo. Si hubiera empezado por los mensajes, habría escrito tres copys excelentes para canales que no se pagan. En un caso con el LTV dado de antemano, el enunciado está diciendo cuál es la pregunta real.</td></tr>
+<tr class="key"><td><b>Un perfil que no es tu público objetivo enseña más que tres que sí lo son.</b></td><td>La variante B de la fila 1 no existía en el diseño: la obligó probar el mensaje con una usuaria sin mora, que se sintió ofendida por ser tratada como alguien con un problema. La partición por motivación en lugar de por demografía salió de ahí.</td></tr>
+<tr class="key"><td><b>En un canal con dos compradores, el conflicto entre ellos es el diseño.</b></td><td>El experimento 2 falló dos veces por tratar al empleador como el canal de inscripción. Empleador y colaborador tienen incentivos opuestos —uno quiere datos, el otro invisibilidad— y hasta que eso se resolvió explícitamente (aval sin inscripción, reporte agregado con piso de 10), ningún copy funcionaba.</td></tr>
+<tr class="alert"><td><b>La conclusión que suena más sofisticada es la que hay que verificar primero.</b></td><td>El error de CC-01 —creer que la segunda generación salvaba la economía del canal de referidos— era elegante, encajaba con lo que el enunciado pedía y nadie lo habría cuestionado en una presentación. Solo apareció al escribir la fórmula. Las ideas que no se pueden poner en una celda son las que hay que desconfiar.</td></tr>
+<tr><td><b>Documentar los intentos descartados fue más útil para decidir que documentar los aceptados.</b></td><td>Los cinco mensajes descartados explican el diseño final mejor que el diseño final. El V2 de la fila 2 es el que demuestra que la política de privacidad no resuelve un problema de exposición social.</td></tr>
+<tr><td><b>Modelar contra los propios números es lo que vuelve creíble el resto.</b></td><td>Contabilizar el mes gratuito como costo y cargar la firma del convenio completa a los 30 días deja dos de los tres experimentos por debajo del umbral. Esa es la lectura honesta, y es la que permite defender la lectura en régimen sin que parezca una excusa.</td></tr>
+</table>
+
+<h3>7.3 Qué haría distinto con más tiempo y con acceso a datos</h3>
+<ul>
+<li><b>Medir en lugar de suponer la tasa espontánea.</b> El supuesto S3 es el que decide si un experimento funcionó y hoy es una
+cifra inventada por mí. Con acceso a datos, lo primero sería un holdout corriendo una semana antes del lanzamiento, para que el
+día 30 la comparación sea contra un número medido.</li>
+<li><b>Confirmar la categoría de la plantilla de WhatsApp antes de presupuestar.</b> Es el riesgo R-01 y el que más puede mover el
+resultado: duplica el CAC del mejor experimento y lo tumba por debajo del umbral.</li>
+<li><b>Segmentar el LTV por canal.</b> El enunciado lo fija igual para todos, y es casi seguro que el usuario que llega por
+convenio de empleador retiene más que el que llega por referido. Si eso es cierto, cambia el orden de prioridad de las filas.</li>
+<li><b>Probar los mensajes con personas reales y no solo con perfiles simulados.</b> La simulación con IA sirvió para encontrar
+objeciones y descartar cinco versiones a costo cero, que es exactamente para lo que sirve. No sirve para estimar tasas de compra,
+y por eso todas las tasas de este modelo están declaradas como supuestos propios y no como resultados de la simulación.</li>
+<li><b>Instrumentar la retención desde el día 1</b>, no al mes 3. Es la variable de la que dependen los tres experimentos.</li>
+</ul>
+
+<h3>7.4 Nota final</h3>
+<p class="lead">Si tuviera que defender este caso en una frase: el enunciado entrega el LTV, y el LTV entrega la respuesta. Con
+S/ 24 de margen por cliente, la pregunta no es qué campaña hacer con S/ 4.000, sino cuáles son los únicos tres canales que
+caben debajo de un techo de CAC de S/ 16 y cómo medir, con un grupo de control de verdad, si alguno de ellos causó algo. Las
+primeras suscripciones se consiguen en la base propia que ya existe y que nadie está cobrando; el crecimiento sostenido no se
+consigue en adquisición, sino subiendo la vida del cliente de dos meses a cuatro. Eso último el enunciado no lo pedía, y es la
+recomendación más importante que tengo para dar.</p>
+
+<div class="pb"></div>
+<h2>Anexo A — Fuentes públicas consultadas</h2>
+<table>
+<tr><th style="width:28%">Fuente</th><th style="width:44%">Qué se tomó</th><th style="width:28%">Dónde se usa</th></tr>
+<tr><td><b>reevalua.com</b><br>Sitio oficial</td><td>Propuesta de valor; existencia y precio de Reevalúa+ (S/ 20 al mes con reporte de deudas, metas, tareas y seguimiento por WhatsApp); cuenta básica gratuita y score gratis; los cinco segmentos que la web reconoce; «Reevalúa para empresas»; red de 166+ entidades; certificaciones ISO 27001:2022 y SOC 2 Type II; titulares de marca; casos ilustrativos que la web declara simulados; y las renuncias explícitas a prometer descuentos, aprobaciones o mejoras de score.</td><td>Columnas «¿A quién le pasa qué?» y «Fuente pública» de la matriz; hoja Supuestos; tono de los tres mensajes; decisión D-06.</td></tr>
+<tr><td><b>cdn.reevalua.com</b><br>Términos y Condiciones (jun-2025) y Política de Privacidad (dic-2025)</td><td>Razón social Instacash Perú S.A.C., RUC 20606997559; alcance exclusivo en Perú; naturaleza civil de la relación contractual; y que no se encuentra bajo regulación de la SBS ni de la SMV.</td><td>Encabezado del correo institucional del experimento 2, donde el aval del empleador exige nombrar a la empresa real detrás de la marca.</td></tr>
+<tr><td><b>about.fb.com</b><br>Introducing Muse (set-2026)</td><td>Narrativa encadenada en la que un insumo cotidiano escala paso a paso hasta un resultado mayor; bloque de confianza en viñetas centrado en controles del usuario y no en promesas técnicas; canal familiar como promesa de producto.</td><td>Experimento 1 (encadenamiento score → deudas → plan → acuerdo) y experimento 2 (las tres viñetas de privacidad).</td></tr>
+<tr><td><b>grok.com</b><br>Grok Bot 101, xAI</td><td>Analogía de partida; narrativa de origen con antes y después; anáfora de cierre; honestidad explícita sobre riesgos y permisos.</td><td>Experimento 3: «pasé de S/ 1.450 a S/ 980» es la narrativa de origen aplicada al logro del referidor.</td></tr>
+<tr><td><b>claude.com</b><br>Claude Duet, Anthropic</td><td>Subtítulos redactados como frases de resultado y no como nombres de función; testimonios con nombre, rol y situación concreta; CTA repetido; honestidad calibrada sobre los límites del producto.</td><td>Asunto del correo del experimento 2; y la decisión D-07 de vender el aviso de vencimiento en lugar del reporte de deudas.</td></tr>
+<tr class="key"><td><b>openai.com</b><br>Introducing Dots, OpenAI</td><td><b>Par autonomía-control:</b> cada beneficio de «trabaja solo» acompañado de «tú apruebas». Plantilla de caso de uso por rol. Encabezados como afirmaciones de confianza. Honestidad calibrada.</td><td><b>Recurso principal adaptado en la fila prioritaria</b> (experimento 1): «nosotros negociamos / tú autorizas cada paso».</td></tr>
+<tr><td><b>instinct.com</b><br>Sitio oficial</td><td>Titular de definición en una frase; contraste de simplicidad («no new interfaces»); canal familiar como promesa; CTA de acción mínima.</td><td>Experimento 1: el «Text Instinct» se convierte en «responde 1», sin app ni formulario.</td></tr>
+<tr><td><b>PMI</b><br>PMBOK® Guide, 8ª edición (nov-2025)</td><td>Estructura de 6 principios, 7 dominios de desempeño (gobernanza, alcance, cronograma, finanzas, interesados, recursos y riesgo) y 5 áreas de enfoque.</td><td>Estructura de este expediente (§2 a §7).</td></tr>
+</table>
+
+<h2>Anexo B — Perfiles ficticios usados en las simulaciones</h2>
+<p class="small">Los cuatro perfiles son invención propia, construidos para tener motivaciones deliberadamente distintas. No
+corresponden a personas reales ni a datos de clientes.</p>
+<table>
+<tr><th style="width:17%">Perfil</th><th style="width:28%">Situación</th><th style="width:27%">Qué lo mueve</th><th style="width:28%">Qué lo frena</th></tr>
+<tr><td><b>P1 · Jhoselyn Quispe</b><br>29, San Juan de Lurigancho, asistente administrativa, S/ 1.800</td><td>Tres deudas por S/ 5.100; se atrasa pocos días por olvido; crédito de S/ 3.000 rechazado sin explicación.</td><td>Entender por qué la rechazaron y dejar de pagar moras.</td><td>Desconfía de todo lo que suene a «limpio tu Infocorp»; los S/ 20 son un cobro más sobre tres que ya tiene; maneja caja chica y teme que la asocien a endeudamiento.</td></tr>
+<tr><td><b>P2 · Marco Antonio Ríos</b><br>41, Arequipa, dueño de taller mecánico</td><td>Dos tarjetas y un préstamo de capital de trabajo; ya suscriptor; consolidó y bajó su cuota de S/ 1.450 a S/ 980.</td><td>Liberar caja para comprar una elevadora; contar que fue vivo.</td><td>Referir el marco de deuda le puede cerrar el crédito a 30 días con sus proveedores; no quiere volverse comisionista.</td></tr>
+<tr><td><b>P3 · Carmen Loayza</b><br>35, Trujillo, docente nombrada, S/ 2.900</td><td>Préstamo por planilla y tarjeta que paga completa; nunca en mora; junta la inicial de un departamento.</td><td>Llegar antes a su meta de ahorro.</td><td>No se siente en problemas, así que no ve para qué pagar ayuda; teme quedar señalada en su colegio.</td></tr>
+<tr><td><b>P4 · Gabriela Paredes</b><br>44, Lima, jefa de RRHH, 320 colaboradores</td><td>Medida por rotación, clima y ausentismo; poco presupuesto; muchos proveedores ofreciéndole convenios.</td><td>Bajar adelantos de sueldo y descuentos judiciales en planilla; tener un número que llevar a su gerente general.</td><td>Quedar como responsable si algo sale mal; un mal antecedente con una financiera que entró por convenio.</td></tr>
+</table>
+
+<div class="foot">
+Víctor Waldir Morales Mallaupoma · victor.moramall@gmail.com · linkedin.com/in/victor-morales21<br>
+Expediente de proyecto elaborado entre el 2 y el 3 de diciembre de 2026 para la prueba en casa del proceso de selección de
+Gerente de Marketing de Crecimiento de Reevalúa (Instacash Perú S.A.C.).<br>
+Documentado bajo el marco del PMBOK® Guide, 8ª edición. PMBOK es una marca registrada del Project Management Institute; este
+documento no está avalado por el PMI.<br>
+Toda la información sobre Reevalúa proviene de fuentes públicas. Los perfiles de consumidor son ficticios. Todo el gasto es simulado.
+</div>
+
+</body></html>

@@ -1,0 +1,57 @@
+{
+ "referencia": {
+  "CAC del EXP-01": 12.92,
+  "LTV/CAC del EXP-01": 1.86,
+  "Pagos incrementales EXP-01": 56.88,
+  "Pagos incrementales del programa": 116.07,
+  "CAC mezclado en régimen": 15.44,
+  "LTV/CAC en régimen": 1.55,
+  "Meses de retención necesarios": 1.93,
+  "Veredicto en régimen": "ESCALAR EL PROGRAMA",
+  "Comisión máxima admisible": 14
+ },
+ "pruebas": {
+  "msg025": {
+   "desc": "Costo por mensaje de WhatsApp: S/ 0,12 → S/ 0,25 (si la plantilla se clasificara como marketing y no como utilidad)",
+   "res": {
+    "CAC del EXP-01": 24.44,
+    "LTV/CAC del EXP-01": 0.98,
+    "Pagos incrementales EXP-01": 56.88,
+    "Pagos incrementales del programa": 116.07,
+    "CAC mezclado en régimen": 21.08,
+    "LTV/CAC en régimen": 1.14,
+    "Meses de retención necesarios": 2.64,
+    "Veredicto en régimen": "AJUSTAR LA MEZCLA",
+    "Comisión máxima admisible": 14
+   }
+  },
+  "base2000": {
+   "desc": "Base libre contactable: 4.500 → 2.000 usuarios (si la base real fuera mucho menor)",
+   "res": {
+    "CAC del EXP-01": 15.78,
+    "LTV/CAC del EXP-01": 1.52,
+    "Pagos incrementales EXP-01": 25.28,
+    "Pagos incrementales del programa": 74.43,
+    "CAC mezclado en régimen": 17.25,
+    "LTV/CAC en régimen": 1.39,
+    "Meses de retención necesarios": 2.16,
+    "Veredicto en régimen": "AJUSTAR LA MEZCLA",
+    "Comisión máxima admisible": 14
+   }
+  },
+  "meses3": {
+   "desc": "Meses pagados por comprador: 2 → 3 (retención un mes mayor)",
+   "res": {
+    "CAC del EXP-01": 12.92,
+    "LTV/CAC del EXP-01": 2.79,
+    "Pagos incrementales EXP-01": 56.88,
+    "Pagos incrementales del programa": 116.07,
+    "CAC mezclado en régimen": 15.44,
+    "LTV/CAC en régimen": 2.33,
+    "Meses de retención necesarios": 1.93,
+    "Veredicto en régimen": "ESCALAR EL PROGRAMA",
+    "Comisión máxima admisible": 22
+   }
+  }
+ }
+}
